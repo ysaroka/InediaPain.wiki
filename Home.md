@@ -19,6 +19,8 @@ This modification is already included by default in the [InediaInfectedAI](https
 ### Contents
 
 * 📄 [Inedia Pain system guide](Inedia-Pain-system-guide)
+* 📄 [Inedia Pain system Visual guide EN](Inedia-Pain-System-Visual-Guide-EN)
+* 📄 [Inedia Pain system Visual guide RU](Inedia-Pain-System-Visual-Guide-RU)
 * 📄 [Inedia Medicine guide](Inedia-Medicine-guide)
 * 🛠️ [Configuration file](Configuration#configuration-file)
 * 📄 [Configuration options](Configuration#configuration-options)
