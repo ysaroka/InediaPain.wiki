@@ -6,9 +6,9 @@ This modification introduces a [pain system](Inedia-Pain-system-guide) that incl
 
 In addition to the pain system, this modification introduces a [medical system](Inedia-Medicine-guide) that includes a range of medications and medical tools to counteract debuffs and injuries from the pain system, and also allows you to equip any vanilla or custom items and liquids with these properties.
 
-The system is called the pain system because pain is the cornerstone of the entire system and affects the debuffs. The more intense the pain in a limb, the worse and stronger the debuffs. Various types of injuries (deep wounds, fractures, bullet wounds) in themselves cause almost no debuffs, but they affect the pain level and can exacerbate pain-related debuffs. However, if there is no pain (for example, under the effect of painkillers), there will be no debuffs from this injuries.
-
 Additionally, this modification introduces visual effects such as blood, dripping from wounds, blood splatters, and blood pools after death, all of which depend on the damage taken, the weapon type, and the nature of the injury.
+
+The system is called the pain system because pain is the cornerstone of the entire system and affects the debuffs. The more intense the pain in a limb, the worse and stronger the debuffs. Various types of injuries (deep wounds, fractures, bullet wounds) in themselves cause almost no debuffs, but they affect the pain level and can exacerbate pain-related debuffs. However, if there is no pain (for example, under the effect of painkillers), there will be no debuffs from this injuries.
 
 Visual guide for the Inedia Pain System:
 * [EN](Inedia-Pain-System-Visual-Guide-EN)

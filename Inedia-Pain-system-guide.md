@@ -121,7 +121,7 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
 * The vanilla **Painkillers** reduce limb pain percentage by 30% during their effect. Thus, previously almost useless painkiller tablets now become much more useful as they can slightly alleviate pain, thereby removing debuff symptoms. They also double the character's HP recovery speed while active.
 * The vanilla **Epinephrine** reduces the pain level by 30% while active.
 * The vanilla **Morphine** reduces limb pain percentage by 100% during its effect, meaning it removes all debuffs. Morphine also increases the character's HP recovery speed by 20 times while active.
-* This modification introduces the "Tramadol" pills, item class _InediaInfectedAI_Tramadol_. The pill lasts for 3 minutes and, while active, reduces the pain level by 50%. It also increases the character's health recovery speed by 4 times during its effect.
+* This modification introduces the "Tramadol" pills, item class _InediaPain_Tramadol_. The pill lasts for 3 minutes and, while active, reduces the pain level by 50%. It also increases the character's health recovery speed by 4 times during its effect.
 * Remember, these medications do not heal the limb but only temporarily reduce its pain level. After the medication's effect wears off, the pain will return (unless the limb naturally heals itself by that time).
 
 ***
@@ -137,7 +137,7 @@ When receiving damage from various creatures, the player can suffer fractures to
 * These fractures have their own debuffs, described above in the limb debuffs section, and prevent the pain level in the corresponding limb from dropping below a certain threshold while the fracture is active, thereby causing problems for the player.
 * A fractured limb without a splint prevents the pain level from dropping below 80% (red level), while a fractured limb with a splint applied prevents the pain from dropping below 50% (orange level).
 * Fractures increase limbs pain shock debuffs by 3 times, but this number can be reduced by using a stabilization item, depending on the item.
-* The player can apply various types of splints to fractures ![break-arms-splinted](break-arms-splinted-32.png) ![break-legs-splinted](break-legs-splinted-32.png) ![break-torso-splinted](break-torso-splinted-32.png) ![break-head-splinted](break-head-splinted-32.png). A basic crafted splint made of sticks and cloth can only be applied to legs and arms fractures, while plastic cast splints (from the "InediaInfectedAI_SplintKit" item) can be applied to any limb. Applying a splint reduces the limb's recovery time and also decreases pain shock debuffs depending on the type of splint.
+* The player can apply various types of splints to fractures ![break-arms-splinted](break-arms-splinted-32.png) ![break-legs-splinted](break-legs-splinted-32.png) ![break-torso-splinted](break-torso-splinted-32.png) ![break-head-splinted](break-head-splinted-32.png). A basic crafted splint made of sticks and cloth can only be applied to legs and arms fractures, while plastic cast splints (from the "InediaPain_SplintKit" item) can be applied to any limb. Applying a splint reduces the limb's recovery time and also decreases pain shock debuffs depending on the type of splint.
 * Using the parameter _LimbsBreakFromFalls_, you can disable limb fractures from falls, and with the parameter _LegsBreakFromTraps_, you can disable leg fracture from stepping into a bear trap.
 * How is the chance of getting a fracture calculated?
     * If, after receiving pain damage to a limb, its pain level exceeds or equals _LimbsBreakPainThresholdPercent_ percent, the character has a chances to suffer a fracture of that limb. The fracture chance in percent is calculated using the formula: `0.03125 * 2 ^ (LimbPainPercent / 10)`, where "^" denotes exponentiation. A limb fracture cannot occur more than once per minute.
@@ -145,8 +145,8 @@ When receiving damage from various creatures, the player can suffer fractures to
 
 ### Medications that affect fractures.
 * The vanilla splint can accelerate the recovery of leg fractures by 1.5 times, but it only works on legs and arms fractures and does not work on other types of fractures. The vanilla splint also reduces shock debuffs from fractures by 1.5 times.
-* This modification introduces a special item, "Splint Kit", the item class _InediaInfectedAI_SplintKit_, that allows the player to apply splints (plastic bandages and dressings) to any limb. This type of splint increases the limb's recovery time by 3 times and also reduces limbs pain shock debuffs by 3 times.
-* Also this modification added item "Calcium hydroxyapatite caps", the item class _InediaInfectedAI_Calcium_. By default, the capsule lasts for 5 minutes after use, doubling the fracture recovery speed. Please note that the medication also affects the healing speed of vanilla leg breaks.
+* This modification introduces a special item, "Splint Kit", the item class _InediaPain_SplintKit_, that allows the player to apply splints (plastic bandages and dressings) to any limb. This type of splint increases the limb's recovery time by 3 times and also reduces limbs pain shock debuffs by 3 times.
+* Also this modification added item "Calcium hydroxyapatite caps", the item class _InediaPain_Calcium_. By default, the capsule lasts for 5 minutes after use, doubling the fracture recovery speed. Please note that the medication also affects the healing speed of vanilla leg breaks.
 * You can find the _types.xml_ for all Inedia-medications in the root of the modification add-on, directory "types".
 
 ***
@@ -174,15 +174,15 @@ When receiving damage from various creatures, the player can suffer deep wounds 
 
 ### Medications that affect deep wounds.
 
-* You can stitch a deep wound only while under the effect of a painkiller higher than low level ("Morphine", "Codeine", "Adrenaline", "Vodka" liquid, "Tramadol", item class _InediaInfectedAI_Tramadol_).
+* You can stitch a deep wound only while under the effect of a painkiller higher than low level ("Morphine", "Codeine", "Adrenaline", "Vodka" liquid, "Tramadol", item class _InediaPain_Tramadol_).
 * If the character performs surgery with an unsterilized item, they will get a blood infection with a 100% chance.
 * Bleeding can be stopped with any bandage item. After the bleeding is stopped, the pain will no longer be fixed at 80% (red level) and will decrease to 50% (orange level).
 * Each bandage has an effective duration, after which it starts to allow 50% of the blood to leak, and the player will be informed with a corresponding sound and icon ![deep-wound-arms-bandaged-uneffective-32](deep-wound-arms-bandaged-uneffective-32.png) ![deep-wound-legs-bandaged-uneffective](deep-wound-legs-bandaged-uneffective-32.png) ![deep-wound-torso-bandaged-uneffective](deep-wound-torso-bandaged-uneffective-32.png) ![deep-wound-head-bandaged-uneffective](deep-wound-head-bandaged-uneffective-32.png).
 * Bandages can provide a regeneration bonus to a limb. The higher the bonus, the faster the limb will heal under the effect of that bandage.
-* Vanilla rags do not have regeneration bonus and also have a very short effective duration. The vanilla bandage has a medium duration and provides a x1.5 regeneration bonus. The hemostatic bandage (item class _InediaInfectedAI_HemostaticDressing_) has a x3 regeneration bonus and the longest duration, sufficient for complete wound healing.
-* Any sewing kit can be used to stitch the limb, but it only has a 50% success rate. In case of failure, the wound will reopen, causing bleeding, setting the pain level to at least 80%. As a result of the procedure, regardless of the outcome, the character loses blood, with the amount of blood loss depending on the type of item used. To stitch the wound with a 100% success rate, you need to use a special item introduced by this modification - the "Surgical Kit", item class _InediaInfectedAI_SurgicalKit_. With this item, there is no chance of failure, and the character loses very little blood as a result of the procedure. Once the wound is stitched, it disappears, and the pain level can drop to zero.
-* This modification also introduces "Vikasol" pills, item class _InediaInfectedAI_Vikasol_. After consumption, the pill lasts for 5 minutes, doubling the wound healing speed and halving the rate of any bleeding (including vanilla bleeding). These pills can be especially helpful in situations where failed attempts to stitch a wound result in significant blood loss. Taking this pill can mitigate such effects.
-* Additionally, the modification introduces "Sorbifer Durules" pills, item class _InediaInfectedAI_Sorbifer_, which boost blood regeneration by 10 times but only last for 2 minutes. These pills can also be useful during wound-stitching operations.
+* Vanilla rags do not have regeneration bonus and also have a very short effective duration. The vanilla bandage has a medium duration and provides a x1.5 regeneration bonus. The hemostatic bandage (item class _InediaPain_HemostaticDressing_) has a x3 regeneration bonus and the longest duration, sufficient for complete wound healing.
+* Any sewing kit can be used to stitch the limb, but it only has a 50% success rate. In case of failure, the wound will reopen, causing bleeding, setting the pain level to at least 80%. As a result of the procedure, regardless of the outcome, the character loses blood, with the amount of blood loss depending on the type of item used. To stitch the wound with a 100% success rate, you need to use a special item introduced by this modification - the "Surgical Kit", item class _InediaPain_SurgicalKit_. With this item, there is no chance of failure, and the character loses very little blood as a result of the procedure. Once the wound is stitched, it disappears, and the pain level can drop to zero.
+* This modification also introduces "Vikasol" pills, item class _InediaPain_Vikasol_. After consumption, the pill lasts for 5 minutes, doubling the wound healing speed and halving the rate of any bleeding (including vanilla bleeding). These pills can be especially helpful in situations where failed attempts to stitch a wound result in significant blood loss. Taking this pill can mitigate such effects.
+* Additionally, the modification introduces "Sorbifer Durules" pills, item class _InediaPain_Sorbifer_, which boost blood regeneration by 10 times but only last for 2 minutes. These pills can also be useful during wound-stitching operations.
 * You can find the _types.xml_ for all Inedia-medications in the root of the modification add-on, directory "types".
 
 ***
@@ -207,10 +207,10 @@ When receiving damage from firearms to unprotected parts of the body, the charac
 
 ### Medicine that affects bullet wounds.
 
-* The bullet can only be extracted under the effect of a medium or higher level painkiller ("Morphine", "Tramadol", item class _InediaInfectedAI_Tramadol_), or the character may be unconscious.
+* The bullet can only be extracted under the effect of a medium or higher level painkiller ("Morphine", "Tramadol", item class _InediaPain_Tramadol_), or the character may be unconscious.
 * If the character performs surgery with an unsterilized item, they will get a blood infection with a 100% chance.
-* Bullet extraction always results in blood loss, regardless of the outcome of the procedure. The blood loss depends on the item used - higher quality items result in less blood loss. Additionally, blood loss can be reduced with a medication that increases blood clotting ("Vikasol" pills, item class _InediaInfectedAI_Vikasol_).
-* The bullet can be extracted using the "Surgical Kit" (item class _InediaInfectedAI_SurgicalKit_) with a very high chance and minimal blood loss.
+* Bullet extraction always results in blood loss, regardless of the outcome of the procedure. The blood loss depends on the item used - higher quality items result in less blood loss. Additionally, blood loss can be reduced with a medication that increases blood clotting ("Vikasol" pills, item class _InediaPain_Vikasol_).
+* The bullet can be extracted using the "Surgical Kit" (item class _InediaPain_SurgicalKit_) with a very high chance and minimal blood loss.
 * The bullet can be extracted with any knife, but with a very small chance and significant blood loss, making it a risky procedure.
 * You can find the _types.xml_ for all Inedia-medications in the root of the modification add-on, directory "types".
 
@@ -223,7 +223,7 @@ When receiving gunshot or piercing weapon damage to the torso from other players
 ![internal-bleeding-32](internal-bleeding-32.png)
 
 * When the torso is injured, leading to bleeding (gunshot, stabbing, etc.), the player has a chance to develop internal bleeding.
-* This is the most unpleasant and dangerous status in the Inedia pain system, as it can only be treated with a "Surgical Kit" (item class _InediaInfectedAI_SurgicalKit_), with a very low success rate and significant blood loss. A very strong painkiller ("Morphine") will also be required for the procedure. Therefore, it will require either great luck or a lot of blood packs.
+* This is the most unpleasant and dangerous status in the Inedia pain system, as it can only be treated with a "Surgical Kit" (item class _InediaPain_SurgicalKit_), with a very low success rate and significant blood loss. A very strong painkiller ("Morphine") will also be required for the procedure. Therefore, it will require either great luck or a lot of blood packs.
 * If the character performs surgery with an unsterilized item, they will get a blood infection with a 100% chance.
 * With this status, the character slowly loses blood until death, and the status has no time limit, meaning it can only be removed through surgery.
 * Despite being a very harsh status, it can be prevented by wearing a regular bulletproof vest. A player in a bulletproof vest will never get this status, as they will not suffer bleeding in the torso, which is the initial condition for developing internal bleeding.
