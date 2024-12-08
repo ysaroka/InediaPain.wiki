@@ -203,7 +203,8 @@ When receiving damage from firearms to unprotected parts of the body, the charac
 * When extracting the bullet, it will always create a deep wound, and if the wound already exists, it will update it and slightly increase the bleeding.
 * Bullet wounds cannot be inflicted on NPCs and bots, as they cannot treat them.
 * How is the chance of receiving a bullet wound calculated?
-    * The chance of a bullet wound is calculated only after receiving vanilla bleeding or a deep wound. If these conditions are met, the chance that the bullet will remain in the limb and not exit is set by the parameter _LimbsBulletRetentionChancePercent_.
+    * An important condition for sustaining a bullet wound is receiving a deep wound.
+    * The chance of sustaining a bullet wound is calculated based on the damage caused by the bullet but cannot be less than 30%. Additionally, there is a minimum damage threshold below which a bullet cannot cause a bullet wound and will instead leave only a deep wound. The more powerful the bullet, the lower the chance it will remain in the body. For example, a .22 LR bullet has a very high chance of staying in the body (almost 100%) but causes only minor bleeding. In contrast, a rifle bullet has a much lower chance of remaining in the body (as it is more likely to pass through) but will leave a deep wound with severe bleeding.
 
 ### Medicine that affects bullet wounds.
 
@@ -230,8 +231,8 @@ When receiving gunshot or piercing weapon damage to the torso from other players
 * The parameter _InternalBleedingBloodLossRateMl_ allows you to set the number of milliliters of blood the character will lose per second when internal bleeding is present.
 * Internal bleeding cannot be inflicted on NPCs and bots, as they cannot treat it.
 * How is the chance of receiving a internal bleeding calculated?
-    * The main condition is receiving vanilla bleeding or a deep wound to the torso, after which the chance of developing internal bleeding is calculated based on the type of attack. The chance is set by the parameter _InternalBleedingMeleeChancePercent_ for melee attacks and by the parameter _InternalBleedingRangeChancePercent_ for ranged attacks.
-    * Keep in mind that the chance is influenced by the vanilla parameter `CfgAmmo Ammo DamageApplied bleedThreshold`, which is always set to "1" for bullets ammo and has different values for various melee weapons. The sharper the weapon, the higher the value.
+    * The main condition is receiving vanilla bleeding or a deep wound to the torso, after which the chance of developing internal bleeding is calculated based on the type of attack.
+    * The chance is influenced by the vanilla parameter `CfgAmmo Ammo DamageApplied bleedThreshold`, which is always set to "1" for bullets ammo and has different values for various melee weapons. The sharper the weapon, the higher the value.
     * Currently, the player can only receive internal bleeding from player attacks, meaning infected and animals cannot inflict this status.
 
 ***
