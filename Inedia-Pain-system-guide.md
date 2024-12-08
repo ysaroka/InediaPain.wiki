@@ -233,7 +233,7 @@ When receiving gunshot or piercing weapon damage to the torso from other players
 * The parameter _InternalBleedingBloodLossRateMl_ allows you to set the number of milliliters of blood the character will lose per second when internal bleeding is present.
 * Internal bleeding cannot be inflicted on NPCs and bots, as they cannot treat it.
 * How is the chance of receiving a internal bleeding calculated?
-    * The main condition is receiving deep wound to the torso, after which the chance of developing internal bleeding is calculated based on the type of attack.
+    * The main condition is receiving a deep wound to the torso, after which the chance of developing internal bleeding is calculated based on the type of attack and the damage dealt.
     * The chance is influenced by the vanilla parameter `CfgAmmo Ammo DamageApplied bleedThreshold`, which is always set to "1" for bullets ammo and has different values for various melee weapons. The sharper the weapon, the higher the value.
     * Currently, the player can only receive internal bleeding from player attacks, meaning infected and animals cannot inflict this status.
 
