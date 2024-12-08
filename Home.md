@@ -39,4 +39,4 @@ This modification is already included by default in the [InediaInfectedAI](https
 
 ### Videos showcasing the description and features of the modification
 
-* 🎬 [@InediaPain - Mod for DayZ Standalone game](https://www.youtube.com/watch?v=XXX)
+* 🎬 [@InediaPain - Mod for DayZ Standalone game](https://www.youtube.com/watch?v=h186RQrb39g)
