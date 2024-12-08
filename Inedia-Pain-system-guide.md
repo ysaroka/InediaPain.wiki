@@ -169,7 +169,9 @@ When receiving damage from various creatures, the player can suffer deep wounds 
 * Using the parameter _LimbsDeepWoundFromFalls_, you can disable limb deep wounds from falls, and with the parameter _LegsDeepWoundFromTraps_, you can disable leg deep wound from stepping into a bear trap.
 * The _PainSystemNotificationsType_ parameter allows you to change the notification type for the deep wounds system (to in-game chat, pop-up, or disable notifications altogether).
 * How is the chance of receiving a deep wound calculated?
-    * It's quite simple. The first condition for getting a deep wound is receiving a vanilla cut. Once a vanilla cut is inflicted, the chance of getting a deep wound is determined by the ammo used to inflict the damage, specifically the "CfgAmmo AmmoClass DamageApplied bleedThreshold" parameter. The chance of getting a deep wound is equal to [bleedThreshold * 100] percent.
+    * A deep wound cannot be inflicted on a limb that is 100% protected against blood damage. For example, it is impossible to cause a deep wound to the torso if the character is wearing a bulletproof vest.
+    * If blood damage occurs, then the chance of getting a deep wound is determined by the ammo used to inflict the damage, specifically the "CfgAmmo AmmoClass DamageApplied bleedThreshold" parameter. The chance of getting a deep wound is equal to [bleedThreshold * 100] percent.
+    * The chance of infected causing deep wounds has been reduced by 10 times.
     * With the _PlayersDeepWoundChancesMultiplier_, _ZombiesDeepWoundChancesMultiplier_, _AnimalsDeepWoundChancesMultiplier_ parameters, you can influence the chance of getting a deep wound when taking damage from any type of creature.
 
 ### Medications that affect deep wounds.
