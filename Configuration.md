@@ -203,7 +203,7 @@ This parameter allows you to specify the pain multiplier that the character rece
 
 For example, by setting the multiplier to "0.5", you can reduce the pain by half, and by setting it to "2", you can double the pain.
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -215,7 +215,7 @@ This parameter allows you to specify the pain multiplier that the character rece
 
 For example, by setting the multiplier to "0.5", you can reduce the pain by half, and by setting it to "2", you can double the pain.
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -225,7 +225,7 @@ The parameter takes a boolean value, "0" or "1".
 
 If this parameter is enabled, then upon a head break (extended Inedia break system), the character will have a small chance to lose consciousness at any moment.
 
-These parameters are meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled or the extended fracture system (parameter _LimbsBreakSystemIsActive_) is disabled.
+These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the extended fracture system (parameter _LimbsBreakSystemIsActive_) is disabled.
 
 ***
 
@@ -233,9 +233,9 @@ These parameters are meaningless and will not work if the entire InediaPain pain
 
 The parameter takes a boolean value, "0" or "1".
 
-If this parameter is enabled, when head injury (pain) exceeds 90% (InediaPain pain system) from the hits of any entities, the character will lose consciousness for a long time.
+If this parameter is enabled, when head injury (pain) exceeds 90% (Inedia pain system) from the hits of any entities, the character will lose consciousness for a long time.
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -243,9 +243,9 @@ This parameter is meaningless and will not work if the entire InediaPain pain sy
 
 The parameter takes a boolean value, "0" or "1".
 
-If this parameter is enabled, when torso injury (pain) exceeds 90% (InediaPain pain system) from the hits of any entities, the character will be forced to crouch.
+If this parameter is enabled, when torso injury (pain) exceeds 90% (Inedia pain system) from the hits of any entities, the character will be forced to crouch.
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -257,7 +257,7 @@ If this parameter is active, then if the character looks through the sight of th
 
 This debuff will not take effect if the character is lying down.
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -265,11 +265,11 @@ This parameter is meaningless and will not work if the entire InediaPain pain sy
 
 The parameter takes a boolean value, "0" or "1".
 
-If this parameter is enabled, when arms injury (pain) exceeds 90% (InediaPain pain system) from the hits of any entities, then if the character takes aim, he will lower his arms.
+If this parameter is enabled, when arms injury (pain) exceeds 90% (Inedia pain system) from the hits of any entities, then if the character takes aim, he will lower his arms.
 
 This debuff will not take effect if the character is lying down.
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -299,7 +299,7 @@ If an Action is not listed here, the shock damage value for it will be taken fro
 
 The parameter only supports the exact specification of action names, base classes are not supported, and names are case-sensitive.
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -320,7 +320,7 @@ Since there is always a chance of sustaining a break when damage is dealt to the
 
 You can specify not only the exact item class name but also the name of the base class from which it inherits.
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -328,9 +328,9 @@ This parameter is meaningless and will not work if the entire InediaPain pain sy
 
 The parameter takes a boolean value, "0" or "1".
 
-With this parameter, you can disable auditory hallucinations caused by head injury (InediaPain pain system).
+With this parameter, you can disable auditory hallucinations caused by head injury (Inedia pain system).
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -338,9 +338,9 @@ This parameter is meaningless and will not work if the entire InediaPain pain sy
 
 The parameter takes a boolean value, "0" or "1".
 
-With this parameter, you can disable player vomiting caused by head injury (InediaPain pain system).
+With this parameter, you can disable player vomiting caused by head injury (Inedia pain system).
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -348,9 +348,9 @@ This parameter is meaningless and will not work if the entire InediaPain pain sy
 
 The parameter takes a boolean value, "0" or "1".
 
-With this parameter, you can disable the tinnitus sound that players hear when they receive head damage (InediaPain pain system).
+With this parameter, you can disable the tinnitus sound that players hear when they receive head damage (Inedia pain system).
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -358,9 +358,9 @@ This parameter is meaningless and will not work if the entire InediaPain pain sy
 
 The parameter takes a boolean value, "0" or "1".
 
-With this parameter, you can disable the screen blur that the player gets when receive head damage (InediaPain pain system).
+With this parameter, you can disable the screen blur that the player gets when receive head damage (Inedia pain system).
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -368,9 +368,9 @@ This parameter is meaningless and will not work if the entire InediaPain pain sy
 
 The parameter takes a boolean value, "0" or "1".
 
-With this parameter, you can disable the reduction in ambient sounds that the player experiences when receive head damage (InediaPain pain system).
+With this parameter, you can disable the reduction in ambient sounds that the player experiences when receive head damage (Inedia pain system).
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -378,11 +378,11 @@ This parameter is meaningless and will not work if the entire InediaPain pain sy
 
 The parameter takes a boolean value, "0" or "1".
 
-When a character receives a strong blow to the head (InediaPain pain system), their movement speed is significantly reduced for 20 seconds (time is reduced by head protection, such as a helmet or mask).
+When a character receives a strong blow to the head (Inedia pain system), their movement speed is significantly reduced for 20 seconds (time is reduced by head protection, such as a helmet or mask).
 
 You can disable this mechanic using this parameter.
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -390,9 +390,9 @@ This parameter is meaningless and will not work if the entire InediaPain pain sy
 
 The parameter takes a boolean value, "0" or "1".
 
-With this parameter, you can disable arm injury (pain, not vanilla, but in the InediaPain pain system) that the character incurs when dealing damage without gloves to entities or walls.
+With this parameter, you can disable arm injury (pain, not vanilla, but in the Inedia pain system) that the character incurs when dealing damage without gloves to entities or walls.
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -400,9 +400,9 @@ This parameter is meaningless and will not work if the entire InediaPain pain sy
 
 The parameter takes a boolean value, "0" or "1".
 
-With this parameter, you can disable the shock that the character receives when trying to run with severely damaged legs (InediaPain pain system).
+With this parameter, you can disable the shock that the character receives when trying to run with severely damaged legs (Inedia pain system).
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -410,9 +410,9 @@ This parameter is meaningless and will not work if the entire InediaPain pain sy
 
 The parameter takes a boolean value, "0" or "1".
 
-With this parameter, you can disable the shock that the character receives when attempting a melee attack with damaged arms (InediaPain pain system).
+With this parameter, you can disable the shock that the character receives when attempting a melee attack with damaged arms (Inedia pain system).
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -424,7 +424,7 @@ If this parameter is set to "0", the extended limb fracture system will be compl
 
 You can read more about the fracture system [here](Inedia-Pain-system-guide#fractures-system).
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -436,7 +436,7 @@ With this parameter, you can set the pain threshold of a limb, starting from whi
 
 You can read more about the fracture system [here](Inedia-Pain-system-guide#fractures-system).
 
-These parameter are meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled or the extended fracture system (parameter _LimbsBreakSystemIsActive_) is disabled.
+These parameter are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the extended fracture system (parameter _LimbsBreakSystemIsActive_) is disabled.
 
 ***
 
@@ -453,7 +453,7 @@ If you set these parameters to "0", the fracture for the given limb will be disa
 
 You can read more about the fracture system [here](Inedia-Pain-system-guide#fractures-system).
 
-These parameters are meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled or the extended fracture system (parameter _LimbsBreakSystemIsActive_) is disabled.
+These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the extended fracture system (parameter _LimbsBreakSystemIsActive_) is disabled.
 
 ***
 
@@ -465,7 +465,7 @@ This parameter allows you to disable limbs fractures for the character from fall
 
 The chances of a fracture from a fall do not depend on the parameter_LimbsBreakPainThresholdPercent_, a different calculation system is used there, and it is only disabled by this parameter.
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -477,7 +477,7 @@ This parameter allows you to disable leg fractures for the character from bear t
 
 The chance of a fracture from a bear trap is always 100% and does not depend on the parameter _LimbsBreakPainThresholdPercent_, and this mechanic is disabled only by this specific parameter.
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -489,7 +489,7 @@ If this parameter is set to "0", the limb deep wound system will be completely d
 
 You can read more about the deep wound system [here](Inedia-Pain-system-guide#deep-wounds-system).
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -506,7 +506,7 @@ If you set these parameters to "0", the deep wound for the given limb will be di
 
 You can read more about the deep wound system [here](Inedia-Pain-system-guide#deep-wounds-system).
 
-These parameters are meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsDeepWoundSystemIsActive_) is disabled.
+These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsDeepWoundSystemIsActive_) is disabled.
 
 ***
 
@@ -518,7 +518,7 @@ The bleeding rate of vanilla cuts remained too high in the context of deep wound
 
 You can read more about the deep wound system [here](Inedia-Pain-system-guide#deep-wounds-system).
 
-These parameters are meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsDeepWoundSystemIsActive_) is disabled.
+These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsDeepWoundSystemIsActive_) is disabled.
 
 ***
 
@@ -528,7 +528,7 @@ The parameter takes a boolean value, "0" or "1".
 
 This parameter allows you to disable limbs deep wounds for the character from falls from height.
 
-These parameters are meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsDeepWoundSystemIsActive_) is disabled.
+These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsDeepWoundSystemIsActive_) is disabled.
 
 ***
 
@@ -540,7 +540,7 @@ This parameter allows you to disable leg deep wounds for the character from bear
 
 The chance of a deep wound from a bear trap is always 100% and doesn't depend on anything.
 
-These parameters are meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsDeepWoundSystemIsActive_) is disabled.
+These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsDeepWoundSystemIsActive_) is disabled.
 
 ***
 
@@ -552,7 +552,7 @@ This parameter allows you to enable or disable the character's bullet wound syst
 
 You can read more about the bullet system [here](Inedia-Pain-system-guide#bullet-wounds-system).
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -564,7 +564,7 @@ This parameter defines the percentage chance that a bullet will remain lodged in
 
 You can read more about the bullet system [here](Inedia-Pain-system-guide#bullet-wounds-system).
 
-These parameters are meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsBulletSystemIsActive_) is disabled.
+These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsBulletSystemIsActive_) is disabled.
 
 ***
 
@@ -576,7 +576,7 @@ This parameter allows you to set the time until the second stage begins if the p
 
 You can read more about the bullet system [here](Inedia-Pain-system-guide#bullet-wounds-system).
 
-These parameters are meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsBulletSystemIsActive_) is disabled.
+These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsBulletSystemIsActive_) is disabled.
 
 ***
 
@@ -588,7 +588,7 @@ This parameter allows you to enable or disable the character's internal bleeding
 
 You can read more about the internal bleeding system [here](Inedia-Pain-system-guide#internal-bleeding-system).
 
-This parameter is meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled.
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
@@ -600,7 +600,7 @@ This parameter allows you to set the character's internal bleeding rate (ml/sec)
 
 You can read more about the internal bleeding system [here](Inedia-Pain-system-guide#internal-bleeding-system).
 
-These parameter are meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled or the internal bleeding system (parameter _InternalBleedingSystemIsActive_) is disabled.
+These parameter are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the internal bleeding system (parameter _InternalBleedingSystemIsActive_) is disabled.
 
 ***
 
@@ -623,7 +623,7 @@ For melee attacks, however, this depends on the type of weapon and decreases as 
 
 You can read more about the internal bleeding system [here](Inedia-Pain-system-guide#internal-bleeding-system).
 
-These parameters are meaningless and will not work if the entire InediaPain pain system (parameter _PainSystemIsActive_) is disabled or the internal bleeding system (parameter _InternalBleedingSystemIsActive_) is disabled.
+These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the internal bleeding system (parameter _InternalBleedingSystemIsActive_) is disabled.
 
 ***
 
