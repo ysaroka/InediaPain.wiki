@@ -4,7 +4,7 @@ Welcome to the InediaPain wiki!
 
 This modification introduces a [pain system](Inedia-Pain-system-guide) that includes various pain debuffs and injuries (deep wounds, fractures, bullet wounds, internal bleeding) that a player can incur on different limbs.
 
-In addition to the pain system, this modification introduces a [medical system](Inedia-Medicine-guide) that includes a range of medications and medical tools to counteract debuffs and injuries from the pain system, and also allows you to equip any vanilla or custom items and liquids with these properties.
+In addition to the pain system, this modification introduces a [medical system](Inedia-Medicine-guide) that includes a range of medications and medical tools to counteract debuffs and injuries from the pain system, and also allows you to equip any vanilla or custom items and liquids with these properties. The `types.xml` file and other server settings for all medical items are available in the `types` directory at the root of the addon.
 
 Additionally, this modification introduces visual effects such as blood, dripping from wounds, blood splatters, and blood pools after death, all of which depend on the damage taken, the weapon type, and the nature of the injury.
 
