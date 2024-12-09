@@ -33,7 +33,7 @@ This modification is already included by default in the [InediaInfectedAI](https
 
 ### Links
 
-* 🎮 [Modification page in steam workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=XXX)
+* 🎮 [Modification page in steam workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3381261297)
 * 💬 [Discord link](https://discord.gg/y2kF9PjPts)
 * 💬 [Telegram group link](https://t.me/inediadayzmods)
 
