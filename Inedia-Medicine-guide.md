@@ -299,6 +299,8 @@ Similar to medications, you can add properties to any of your items that allow t
                 DeepWoundClosureItemAllowedLimbs[]={"head", "arms", "legs", "torso"};
                 DeepWoundClosureItemRequiredPainkillerLevel=1;
                 DeepWoundClosureItemActionTimeSeconds=10;
+                DeepWoundClosureItemActionText="#STR_inediapain_wound_closure_tool_close_wound";
+                DeepWoundClosureItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
                 DeepWoundClosureItemQuantityPerUse=1;
                 DeepWoundClosureItemSuccessChancePercent=30;
                 DeepWoundClosureItemProcedureBloodLossMl=150;
@@ -308,6 +310,8 @@ Similar to medications, you can add properties to any of your items that allow t
                 ExtractBulletItemAllowedLimbs[]={"head", "arms", "legs", "torso"};
                 ExtractBulletItemRequiredPainkillerLevel=2;
                 ExtractBulletItemActionTimeSeconds=10;
+                ExtractBulletItemActionText="#STR_inediapain_bullet_extraction_tool_extract_bullet";
+                ExtractBulletItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
                 ExtractBulletItemQuantityPerUse=20;
                 ExtractBulletItemSuccessChancePercent=80;
                 ExtractBulletItemProcedureBloodLossMl=100;
@@ -316,6 +320,8 @@ Similar to medications, you can add properties to any of your items that allow t
                 IsInternalBleedingStoppingItem=1;
                 InternalBleedingStoppingItemRequiredPainkillerLevel=3;
                 InternalBleedingStoppingItemActionTimeSeconds=10;
+                InternalBleedingStoppingItemActionText="#STR_inediapain_internal_bleeding_treatment_tool_stop_internal_bleeding";
+                InternalBleedingStoppingItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
                 InternalBleedingStoppingItemQuantityPerUse=20;
                 InternalBleedingStoppingItemSuccessChancePercent=30;
                 InternalBleedingStoppingItemProcedureBloodLossMl=500;
@@ -326,6 +332,8 @@ Similar to medications, you can add properties to any of your items that allow t
                 DeepWoundBandageItemEffectiveDurationSeconds = 600;
                 DeepWoundBandageItemRegenerationMultiplier = 1.5;
                 DeepWoundBandageItemActionTimeSeconds=5;
+                DeepWoundBandageItemActionText="#STR_inediapain_bandage_wound";
+                DeepWoundBandageItemActionAnimationId=58; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
                 DeepWoundBandageItemQuantityPerUse=1;
 
                 // Tool for stabilizing broken limbs
@@ -334,11 +342,15 @@ Similar to medications, you can add properties to any of your items that allow t
                 FractureStabilizationItemShockReductionMultiplier = 1.5;
                 FractureStabilizationItemRegenerationMultiplier = 1.5;
                 FractureStabilizationItemActionTimeSeconds=10;
+                FractureStabilizationItemActionText="#STR_inediapain_stabilize_break";
+                FractureStabilizationItemActionAnimationId=59; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
                 FractureStabilizationItemQuantityPerUse=1;
 
                 // Tool for closing vanilla scratches
                 IsCutClosureItem=1;
                 CutClosureItemActionTimeSeconds=5;
+                CutClosureItemActionText="#STR_inediapain_remove_scratch";
+                CutClosureItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
                 CutClosureItemQuantityPerUse=5;
             }
         }
@@ -363,6 +375,7 @@ If you need to make an item that does not have a consumption action consumable, 
 
                 IsUsableItem=1;
                 UsableItemQuantityPerUse=1;
+                UsableItemActionText="#use";
 
                 IsHealthRegenItem=1;
                 HealthRegenItemDurationSeconds=60;
