@@ -18,10 +18,16 @@
         "ArmsLowerWhenOverPainedArmsReceivingHits": 1,
         "ArmsPainShockDamageActions": {
             "all": 2.0,
-            "ActionUnrestrainSelf": 1.0,
             "ActionPushCar": 4.0,
             "ActionMineRock": 4.0,
-            "ActionMineTree": 4.0
+            "ActionForceConsume": 0.0,
+            "ActionEatTabletFromWrapper": 0.0,
+            "ActionConsumeSingle": 0.0,
+            "ActionUnrestrainSelf": 1.0,
+            "ActionConsume": 0.0,
+            "ActionForceConsumeSingle": 0.0,
+            "ActionMineTree": 4.0,
+            "ActionEatPillFromBottle": 0.0
         },
         "ArmsPainUnrestrainItems": {
             "MetalWireLocked": 4.0,
