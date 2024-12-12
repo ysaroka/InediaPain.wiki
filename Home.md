@@ -16,6 +16,8 @@ Visual guide for the Inedia Pain System:
 
 This modification is already included by default in the [InediaInfectedAI](https://steamcommunity.com/sharedfiles/filedetails/?id=3031784065) mod, so if you're using [InediaInfectedAI](https://steamcommunity.com/sharedfiles/filedetails/?id=3031784065), you don't need to install it. In this case, "InediaPain" is configured in the "InediaInfectedAIConfig.json" configuration file, under the _Players.*_ parameters.
 
+The "InediaPain" was implemented as a separate modification for those who wish to use it independently of [InediaInfectedAI](https://steamcommunity.com/sharedfiles/filedetails/?id=3031784065) and the boilerplate associated with the infected.
+
 ### Contents
 
 * 📄 [Inedia Pain system guide](Inedia-Pain-system-guide)
