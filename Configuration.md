@@ -221,16 +221,6 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 ***
 
-### UnconsciousWhenHeadBreak
-
-The parameter takes a boolean value, "0" or "1".
-
-If this parameter is enabled, then upon a head break (extended Inedia break system), the character will have a small chance to lose consciousness at any moment.
-
-These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the extended fracture system (parameter _LimbsBreakSystemIsActive_) is disabled.
-
-***
-
 ### UnconsciousWhenOverPainedHeadReceivingHits
 
 The parameter takes a boolean value, "0" or "1".
@@ -418,6 +408,38 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 ***
 
+### PlayersPainDisarmChancesMultiplier
+### ZombiesPainDisarmChancesMultiplier
+### AnimalsPainDisarmChancesMultiplier
+
+This parameters accepts float values from "0" to infinity.
+
+These parameters allow you to adjust the default chance of a creature disarming the player by striking their arms.
+
+For example, setting the parameter to "0.5" will halve this chance, while setting it to "2" will double it.
+
+Setting the parameter to "0" will prevent the creature from being able to disarm the player altogether.
+
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
+
+***
+
+### PlayersPainDamageMultiplier
+### ZombiesPainDamageMultiplier
+### AnimalsPainDamageMultiplier
+
+This parameters accepts float values from "0" to infinity.
+
+These parameters allow you to modify the pain damage multipliers that the player will receive from different types of creatures.
+
+For example, setting a multiplier to "0.5" will reduce the pain damage by half, while setting it to "2" will double it.
+
+Setting the parameter to "0" will prevent the creature from inflicting any pain damage on the player.
+
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
+
+***
+
 ### LimbsBreakSystemIsActive
 
 The parameter takes a boolean value, "0" or "1".
@@ -478,6 +500,32 @@ The parameter takes a boolean value, "0" or "1".
 This parameter allows you to disable leg fractures for the character from bear traps.
 
 The chance of a fracture from a bear trap is always 100% and does not depend on the parameter _LimbsBreakPainThresholdPercent_, and this mechanic is disabled only by this specific parameter.
+
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
+
+***
+
+### UnconsciousWhenHeadBreak
+
+The parameter takes a boolean value, "0" or "1".
+
+If this parameter is enabled, then upon a head break (extended Inedia break system), the character will have a small chance to lose consciousness at any moment.
+
+These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the extended fracture system (parameter _LimbsBreakSystemIsActive_) is disabled.
+
+***
+
+### PlayersBreakChancesMultiplier
+### ZombiesBreakChancesMultiplier
+### AnimalsBreakChancesMultiplier
+
+This parameters accepts float values from "0" to infinity.
+
+These parameters allow you to influence the default chance that a creature will break a player's limb when hitting it.
+
+For example, setting the parameter value to "0.5" will reduce this chance by half, while setting it to "2" will double it.
+
+If the parameter value is set to "0", the creature will not be able to break the player's limb at all.
 
 This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
@@ -545,6 +593,22 @@ This parameter allows you to disable leg deep wounds for the character from bear
 The chance of a deep wound from a bear trap is always 100% and doesn't depend on anything.
 
 These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsDeepWoundSystemIsActive_) is disabled.
+
+***
+
+### PlayersDeepWoundChancesMultiplier
+### ZombiesDeepWoundChancesMultiplier
+### AnimalsDeepWoundChancesMultiplier
+
+This parameters accepts float values from "0" to infinity.
+
+Using these parameters, you can influence the default chance that a creature will inflict a deep wound on the player's limb when striking it.
+
+For example, setting the parameter to "0.5" will halve the chance, while setting it to "2" will double it.
+
+Setting the parameter to "0" will prevent the creature from being able to inflict a deep wound on the player altogether.
+
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
 
