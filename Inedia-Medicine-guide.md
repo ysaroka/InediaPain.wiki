@@ -43,9 +43,9 @@ To make dealing with debuffs and injuries from the pain system easier, this modi
 ![Surgical-kit-128](Surgical-kit-128.png)
 * Item class: _InediaPain_SurgicalKit_
 * Allows performing procedures for stitching deep wounds, extracting bullets, and stopping internal bleeding.
-    * Chance to stitch a deep wound: 100%, blood loss: 50 ml.
-    * Chance to extract a bullet: 80%, blood loss: 100 ml.
-    * Chance to stop internal bleeding: 30%, blood loss: 500 ml.
+    * Chance to stitch a deep wound: self - 90%, assist - 100%, blood loss: 50 ml.
+    * Chance to extract a bullet: self - 70%, assist - 80%, blood loss: 100 ml.
+    * Chance to stop internal bleeding: self - 30%, assist - 40%, blood loss: 500 ml.
 
 ##### **Splint Kit**
 ![Splint-kit-128](Splint-kit-128.png)
@@ -85,7 +85,7 @@ To make dealing with debuffs and injuries from the pain system easier, this modi
 ##### **Sewing Kit**
 ![SewingKit-128](SewingKit-128.png)
 * Allows performing procedure for stitching deep wounds.
-    * Chance to stitch a deep wound: 30%, blood loss: 150 ml.
+    * Chance to stitch a deep wound: self - 30%, assist - 40%, blood loss: 150 ml.
 
 ##### **Bandage dressing**
 ![BandageDressing-128](BandageDressing-128.png)
@@ -106,7 +106,7 @@ To make dealing with debuffs and injuries from the pain system easier, this modi
 ##### **Any vanilla knife, except for crafted ones**
 ![SteakKnife-128](SteakKnife-128.png)
 * Allows performing procedure for extracting bullets.
-    * Chance to extract a bullet: 20%, blood loss: 300 ml.
+    * Chance to extract a bullet: self - 20%, assist - 30%, blood loss: 300 ml.
 
 ***
 
@@ -303,6 +303,7 @@ Similar to medications, you can add properties to any of your items that allow t
                 DeepWoundClosureItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
                 DeepWoundClosureItemQuantityPerUse=1;
                 DeepWoundClosureItemSuccessChancePercent=30;
+                DeepWoundClosureItemAssistSuccessChancePercent=40;
                 DeepWoundClosureItemProcedureBloodLossMl=150;
 
                 // Tool for bullet extraction
@@ -313,7 +314,8 @@ Similar to medications, you can add properties to any of your items that allow t
                 ExtractBulletItemActionText="#STR_inediapain_bullet_extraction_tool_extract_bullet";
                 ExtractBulletItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
                 ExtractBulletItemQuantityPerUse=20;
-                ExtractBulletItemSuccessChancePercent=80;
+                ExtractBulletItemSuccessChancePercent=70;
+                ExtractBulletItemAssistSuccessChancePercent=80;
                 ExtractBulletItemProcedureBloodLossMl=100;
 
                 // Tool for stopping internal bleeding
@@ -324,6 +326,7 @@ Similar to medications, you can add properties to any of your items that allow t
                 InternalBleedingStoppingItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
                 InternalBleedingStoppingItemQuantityPerUse=20;
                 InternalBleedingStoppingItemSuccessChancePercent=30;
+                InternalBleedingStoppingItemAssistSuccessChancePercent=40;
                 InternalBleedingStoppingItemProcedureBloodLossMl=500;
 
                 // Tool for bandaging deep wounds
