@@ -3,5 +3,5 @@ Now, the chance of a successful operation is 10% higher when one player performs
 Accordingly, medical item configs now include parameters to configure the success chance for assist surgeries.
 
 The information in the visual guides has been updated:
-EN: https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-EN
-RU: https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-RU
+* EN: https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-EN
+* RU: https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-RU
