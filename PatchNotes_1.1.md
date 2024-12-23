@@ -12,3 +12,6 @@ Now the healing function in these mods also removes all debuffs from the Inedia 
 Due to a lack of time, there are currently no plans to add interfaces for managing the Inedia pain system in these mods.
 
 ### ☑️ 3) Multiple surgical kits or splint kits can now be combined.
+
+### ☑️ *) Fixes:
+- Fixed an issue with the pain system layout that caused many custom chats to function incorrectly.
