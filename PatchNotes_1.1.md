@@ -15,3 +15,4 @@ Due to a lack of time, there are currently no plans to add interfaces for managi
 
 ### ☑️ *) Fixes:
 - Fixed an issue with the pain system layout that caused many custom chats to function incorrectly.
+- Minor compatibility fixes with Terje mods.
