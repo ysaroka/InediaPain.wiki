@@ -163,7 +163,7 @@ When receiving damage from various creatures, the player can suffer deep wounds 
 * If a deep wound is not bandaged, the pain cannot drop below 80% (red level), and if it is bandaged, it cannot drop below 50% (orange level).
 * Just like regular cuts, deep wounds cause bleeding, which can be stopped by applying a bandage to the affected limb ![deep-wound-arms-bandaged](deep-wound-arms-bandaged-32.png) ![deep-wound-legs-bandaged](deep-wound-legs-bandaged-32.png) ![deep-wound-torso-bandaged](deep-wound-torso-bandaged-32.png) ![deep-wound-head-bandaged](deep-wound-head-bandaged-32.png).
 * The bleeding rate of a deep wound depends on the pain damage the player received at the moment the wound was inflicted.
-* If the character receives damage to a bandaged wound, there is a 30% chance the bandage will start to bleed.
+* If a limb with a deep wound takes damage, there is a 20% chance that the duration of the deep wound will be increased by 5 minutes, but not beyond the maximum duration. If the wound was bandaged, the effectiveness of the bandage will be lost, and it will start to allow blood to seep through.
 * When the functionality of deep wounds is active, vanilla cuts turn into scratches and their bleeding rate decreases by 10 times. You can affect the bleeding multiplier of vanilla cuts using the parameter _LimbsDeepWoundVanillaCutBleedRateMultiplier_.
 * Deep wounds cannot be inflicted on NPCs and bots, as they cannot treat them.
 * Using the parameter _LimbsDeepWoundFromFalls_, you can disable limb deep wounds from falls, and with the parameter _LegsDeepWoundFromTraps_, you can disable leg deep wound from stepping into a bear trap.
