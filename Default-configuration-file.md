@@ -73,7 +73,7 @@
         "LimbsDeepWoundFromFalls": 1,
         "LegsDeepWoundFromTraps": 1,
         "PlayersDeepWoundChancesMultiplier": 1.0,
-        "ZombiesDeepWoundChancesMultiplier": 0.30000001192092898,
+        "ZombiesDeepWoundChancesMultiplier": 0.10000000149011612,
         "AnimalsDeepWoundChancesMultiplier": 1.0,
         "LimbsBulletSystemIsActive": 1,
         "LimbsBulletTimeToSecondStageSeconds": 3600.0,
