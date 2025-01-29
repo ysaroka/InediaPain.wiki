@@ -7,3 +7,6 @@
 - The character can no longer receive deep wounds from a collision with a vehicle or a grenade if the damage dealt per hit is less than 3%.
 - Fixed an issue where attempting to extract a bullet with the deep wounds feature disabled did not cause the character to receive vanilla bleeding.
 - Fixed an issue where explosions did not cause deep head wounds to the character.
+
+You can always check what has changed in the default configuration file, which is updated after each modification update:
+https://github.com/ysaroka/InediaPain/wiki/Default-configuration-file
