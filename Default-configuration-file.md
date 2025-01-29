@@ -17,19 +17,7 @@
         "ArmsLowerWhenAimingWithPainedArms": 1,
         "ArmsLowerWhenOverPainedArmsReceivingHits": 1,
         "ArmsPainShockDamageActions": {
-            "all": 2.0,
-            "ActionMineRock": 4.0,
-            "ActionPushCar": 4.0,
-            "ActionForceConsume": 0.0,
-            "ActionConsume": 0.0,
-            "ActionForceConsumeSingle": 0.0,
-            "ActionDisinfectTarget": 0.0,
-            "ActionDisinfectSelf": 0.0,
-            "ActionInjectTarget": 0.0,
-            "ActionInjectSelf": 0.0,
-            "ActionConsumeSingle": 0.0,
-            "ActionUnrestrainSelf": 1.0,
-            "ActionMineTree": 4.0
+            "all": 2.0
         },
         "ArmsPainUnrestrainItems": {
             "MetalWireLocked": 4.0,
@@ -76,7 +64,7 @@
         "ZombiesDeepWoundChancesMultiplier": 0.10000000149011612,
         "AnimalsDeepWoundChancesMultiplier": 1.0,
         "LimbsBulletSystemIsActive": 1,
-        "LimbsBulletTimeToSecondStageSeconds": 3600.0,
+        "LimbsBulletTimeToSecondStageSeconds": 7200.0,
         "InternalBleedingSystemIsActive": 1,
         "InternalBleedingBloodLossRateMl": 2.0,
         "BloodSystemIsActive": 1,
