@@ -1,2 +1,3 @@
-<!--* [PatchNotes_1.2](PatchNotes_1.2)-->
+<!--* [PatchNotes_1.3](PatchNotes_1.3)-->
+* [PatchNotes_1.2](PatchNotes_1.2)
 * [PatchNotes_1.1](PatchNotes_1.1)
