@@ -127,97 +127,101 @@ Now, regarding how to modify item properties or add your own items, this can be 
 ### Properties of medications
 
 For example, this is how you can make any edible item a painkiller of any level:
-
-    class CfgVehicles
+```cpp
+class CfgVehicles
+{
+    class PainkillerLightItemClass
     {
-        class PainkillerLightItemClass
+        class InediaPain
         {
-            class InediaPain
-            {
-                ShowTips=1;
+            ShowTips=1;
 
-                IsPainkillerLightItem=1;
-                PainkillerLightItemDurationSeconds=300;
-            }
-        }
-
-        class PainkillerMediumItemClass
-        {
-            class InediaPain
-            {
-                ShowTips=1;
-
-                IsPainkillerMediumItem=1;
-                PainkillerMediumItemDurationSeconds=180;
-            }
-        }
-
-        class PainkillerStrongItemClass
-        {
-            class InediaPain
-            {
-                ShowTips=1;
-
-                IsPainkillerStrongItem=1;
-                PainkillerStrongItemDurationSeconds=60;
-            }
+            IsPainkillerLightItem=1;
+            PainkillerLightItemDurationSeconds=300;
         }
     }
+
+    class PainkillerMediumItemClass
+    {
+        class InediaPain
+        {
+            ShowTips=1;
+
+            IsPainkillerMediumItem=1;
+            PainkillerMediumItemDurationSeconds=180;
+        }
+    }
+
+    class PainkillerStrongItemClass
+    {
+        class InediaPain
+        {
+            ShowTips=1;
+
+            IsPainkillerStrongItem=1;
+            PainkillerStrongItemDurationSeconds=60;
+        }
+    }
+}
+```
 
 The _ShowTips_ parameter enables or disables the item properties hint that appears before use.
 
 This is how you can make any item a blood regenerating item:
-
-    class CfgVehicles
+```cpp
+class CfgVehicles
+{
+    class BloodRegenItemClass
     {
-        class BloodRegenItemClass
+        class InediaPain
         {
-            class InediaPain
-            {
-                ShowTips=1;
+            ShowTips=1;
 
-                IsBloodRegenItem=1;
-                BloodRegenItemDurationSeconds=300;
-                BloodRegenItemRegenMultiplier=5;
-            }
+            IsBloodRegenItem=1;
+            BloodRegenItemDurationSeconds=300;
+            BloodRegenItemRegenMultiplier=5;
         }
     }
+}
+```
 
 Properties can be combined, for example, to create an item that regenerates blood while also being a strong painkiller:
-
-    class CfgVehicles
+```cpp
+class CfgVehicles
+{
+    class PainkillerStrongBloodRegenItemClass
     {
-        class PainkillerStrongBloodRegenItemClass
+        class InediaPain
         {
-            class InediaPain
-            {
-                ShowTips=1;
+            ShowTips=1;
 
-                IsBloodRegenItem=1;
-                BloodRegenItemDurationSeconds=300;
-                BloodRegenItemRegenMultiplier=5;
+            IsBloodRegenItem=1;
+            BloodRegenItemDurationSeconds=300;
+            BloodRegenItemRegenMultiplier=5;
 
-                IsPainkillerStrongItem=1;
-                PainkillerStrongItemDurationSeconds=60;
-            }
+            IsPainkillerStrongItem=1;
+            PainkillerStrongItemDurationSeconds=60;
         }
     }
+}
+```
 
 These parameters can also be applied to any liquid, granting it specific properties. For example, this is how you can make "Vodka" a weak painkiller:
-
-    class cfgLiquidDefinitions
+```cpp
+class cfgLiquidDefinitions
+{
+    class Vodka
     {
-        class Vodka
+        class InediaPain
         {
-            class InediaPain
-            {
-                ShowTips=1;
+            ShowTips=1;
 
-                IsPainkillerLightItem=1;
-                PainkillerLightItemDurationSeconds=120;
-            }
+            IsPainkillerLightItem=1;
+            PainkillerLightItemDurationSeconds=120;
         }
     }
+}
+```
 
 List of classes for vanilla liquids used in the game: Water, Vodka, Gasoline.
 
@@ -228,183 +232,184 @@ The same applies to items that have a consumption scale. The effect duration wil
 When it comes to consuming multiple items of the same type, the effect from the item with the higher impact will always replace the effect from the item with the lower impact. For example, if the character consumes item 1, which increases blood regeneration by 10 times for 60 seconds, and then consumes item 2, which increases blood regeneration by 5 times for 300 seconds, the effect from item 2 will replace the effect from item 1, as **300\*5 > 10\*60** (in fact, the duration of the first item will be less than 60 seconds, as the second item is consumed later, and the first item has already been active for some time, reducing its duration).
 
 Here is the full list of properties that you can assign to items or liquids:
-
-    class CfgVehicles
+```cpp
+class CfgVehicles
+{
+    class YourItemClass
     {
-        class YourItemClass
+        class InediaPain
         {
-            class InediaPain
-            {
-                ShowTips=1;
+            ShowTips=1;
 
-                // Light painkiller
-                IsPainkillerLightItem = 1;
-                PainkillerLightItemDurationSeconds=120;
+            // Light painkiller
+            IsPainkillerLightItem = 1;
+            PainkillerLightItemDurationSeconds=120;
 
-                // Medium painkiller
-                IsPainkillerMediumItem=1;
-                PainkillerMediumItemDurationSeconds=180;
+            // Medium painkiller
+            IsPainkillerMediumItem=1;
+            PainkillerMediumItemDurationSeconds=180;
 
-                // Strong painkiller
-                IsPainkillerStrongItem=1;
-                PainkillerStrongItemDurationSeconds=60;
+            // Strong painkiller
+            IsPainkillerStrongItem=1;
+            PainkillerStrongItemDurationSeconds=60;
 
-                // Blood regeneration
-                IsBloodRegenItem=1;
-                BloodRegenItemDurationSeconds=300;
-                BloodRegenItemRegenMultiplier=5;
+            // Blood regeneration
+            IsBloodRegenItem=1;
+            BloodRegenItemDurationSeconds=300;
+            BloodRegenItemRegenMultiplier=5;
 
-                // Bleeding slowdown
-                IsBloodClottingItem=1;
-                BloodClottingItemDurationSeconds=300;
-                BloodClottingItemClottingMultiplier=2;
+            // Bleeding slowdown
+            IsBloodClottingItem=1;
+            BloodClottingItemDurationSeconds=300;
+            BloodClottingItemClottingMultiplier=2;
 
-                // Prevention of vomiting
-                IsVomitReliefItem=1;
-                VomitReliefItemDurationSeconds=300;
+            // Prevention of vomiting
+            IsVomitReliefItem=1;
+            VomitReliefItemDurationSeconds=300;
 
-                // Bone regeneration
-                IsBoneRegenItem=1;
-                BoneRegenItemDurationSeconds=300;
-                BoneRegenItemRegenMultiplier=2;
+            // Bone regeneration
+            IsBoneRegenItem=1;
+            BoneRegenItemDurationSeconds=300;
+            BoneRegenItemRegenMultiplier=2;
 
-                // Deep wound regeneration
-                IsDeepWoundRegenItem=1;
-                DeepWoundRegenItemDurationSeconds=300;
-                DeepWoundRegenItemRegenMultiplier=2;
+            // Deep wound regeneration
+            IsDeepWoundRegenItem=1;
+            DeepWoundRegenItemDurationSeconds=300;
+            DeepWoundRegenItemRegenMultiplier=2;
 
-                // Health regeneration
-                IsHealthRegenItem=1;
-                HealthRegenItemDurationSeconds=60;
-                HealthRegenItemRegenMultiplier=20;
-            }
+            // Health regeneration
+            IsHealthRegenItem=1;
+            HealthRegenItemDurationSeconds=60;
+            HealthRegenItemRegenMultiplier=20;
         }
     }
-
+}
+```
 
 ### Properties of medical tools
 
 Similar to medications, you can add properties to any of your items that allow them to function as tools for treating various types of injuries:
-
-    class CfgVehicles
+```cpp
+class CfgVehicles
+{
+    class YourItemClass
     {
-        class YourItemClass
+        class InediaPain
         {
-            class InediaPain
-            {
-                ShowTips=1;
+            ShowTips=1;
 
-                // Tool for closing deep wounds
-                IsDeepWoundClosureItem=1;
-                DeepWoundClosureItemAllowedLimbs[]={"head", "arms", "legs", "torso"};
-                DeepWoundClosureItemRequiredPainkillerLevel=1;
-                DeepWoundClosureItemActionTimeSeconds=10;
-                DeepWoundClosureItemActionText="#STR_inediapain_wound_closure_tool_close_wound";
-                DeepWoundClosureItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
-                DeepWoundClosureItemQuantityPerUse=1;
-                DeepWoundClosureItemSuccessChancePercent=30;
-                DeepWoundClosureItemAssistSuccessChancePercent=40;
-                DeepWoundClosureItemProcedureBloodLossMl=150;
+            // Tool for closing deep wounds
+            IsDeepWoundClosureItem=1;
+            DeepWoundClosureItemAllowedLimbs[]={"head", "arms", "legs", "torso"};
+            DeepWoundClosureItemRequiredPainkillerLevel=1;
+            DeepWoundClosureItemActionTimeSeconds=10;
+            DeepWoundClosureItemActionText="#STR_inediapain_wound_closure_tool_close_wound";
+            DeepWoundClosureItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
+            DeepWoundClosureItemQuantityPerUse=1;
+            DeepWoundClosureItemSuccessChancePercent=30;
+            DeepWoundClosureItemAssistSuccessChancePercent=40;
+            DeepWoundClosureItemProcedureBloodLossMl=150;
 
-                // Tool for bullet extraction
-                IsExtractBulletItem=1;
-                ExtractBulletItemAllowedLimbs[]={"head", "arms", "legs", "torso"};
-                ExtractBulletItemRequiredPainkillerLevel=2;
-                ExtractBulletItemActionTimeSeconds=10;
-                ExtractBulletItemActionText="#STR_inediapain_bullet_extraction_tool_extract_bullet";
-                ExtractBulletItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
-                ExtractBulletItemQuantityPerUse=20;
-                ExtractBulletItemSuccessChancePercent=70;
-                ExtractBulletItemAssistSuccessChancePercent=80;
-                ExtractBulletItemProcedureBloodLossMl=100;
+            // Tool for bullet extraction
+            IsExtractBulletItem=1;
+            ExtractBulletItemAllowedLimbs[]={"head", "arms", "legs", "torso"};
+            ExtractBulletItemRequiredPainkillerLevel=2;
+            ExtractBulletItemActionTimeSeconds=10;
+            ExtractBulletItemActionText="#STR_inediapain_bullet_extraction_tool_extract_bullet";
+            ExtractBulletItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
+            ExtractBulletItemQuantityPerUse=20;
+            ExtractBulletItemSuccessChancePercent=70;
+            ExtractBulletItemAssistSuccessChancePercent=80;
+            ExtractBulletItemProcedureBloodLossMl=100;
 
-                // Tool for stopping internal bleeding
-                IsInternalBleedingStoppingItem=1;
-                InternalBleedingStoppingItemRequiredPainkillerLevel=3;
-                InternalBleedingStoppingItemActionTimeSeconds=10;
-                InternalBleedingStoppingItemActionText="#STR_inediapain_internal_bleeding_treatment_tool_stop_internal_bleeding";
-                InternalBleedingStoppingItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
-                InternalBleedingStoppingItemQuantityPerUse=20;
-                InternalBleedingStoppingItemSuccessChancePercent=30;
-                InternalBleedingStoppingItemAssistSuccessChancePercent=40;
-                InternalBleedingStoppingItemProcedureBloodLossMl=500;
+            // Tool for stopping internal bleeding
+            IsInternalBleedingStoppingItem=1;
+            InternalBleedingStoppingItemRequiredPainkillerLevel=3;
+            InternalBleedingStoppingItemActionTimeSeconds=10;
+            InternalBleedingStoppingItemActionText="#STR_inediapain_internal_bleeding_treatment_tool_stop_internal_bleeding";
+            InternalBleedingStoppingItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
+            InternalBleedingStoppingItemQuantityPerUse=20;
+            InternalBleedingStoppingItemSuccessChancePercent=30;
+            InternalBleedingStoppingItemAssistSuccessChancePercent=40;
+            InternalBleedingStoppingItemProcedureBloodLossMl=500;
 
-                // Tool for bandaging deep wounds
-                IsDeepWoundBandageItem=1;
-                DeepWoundBandageItemAllowedLimbs[]={"head", "arms", "legs", "torso"};
-                DeepWoundBandageItemEffectiveDurationSeconds = 600;
-                DeepWoundBandageItemRegenerationMultiplier = 1.5;
-                DeepWoundBandageItemActionTimeSeconds=5;
-                DeepWoundBandageItemActionText="#STR_inediapain_bandage_wound";
-                DeepWoundBandageItemActionAnimationId=58; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
-                DeepWoundBandageItemQuantityPerUse=1;
+            // Tool for bandaging deep wounds
+            IsDeepWoundBandageItem=1;
+            DeepWoundBandageItemAllowedLimbs[]={"head", "arms", "legs", "torso"};
+            DeepWoundBandageItemEffectiveDurationSeconds = 600;
+            DeepWoundBandageItemRegenerationMultiplier = 1.5;
+            DeepWoundBandageItemActionTimeSeconds=5;
+            DeepWoundBandageItemActionText="#STR_inediapain_bandage_wound";
+            DeepWoundBandageItemActionAnimationId=58; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
+            DeepWoundBandageItemQuantityPerUse=1;
 
-                // Tool for stabilizing broken limbs
-                IsFractureStabilizationItem=1;
-                FractureStabilizationItemAllowedLimbs[]={"head", "arms", "legs", "torso"};
-                FractureStabilizationItemShockReductionMultiplier = 1.5;
-                FractureStabilizationItemRegenerationMultiplier = 1.5;
-                FractureStabilizationItemActionTimeSeconds=10;
-                FractureStabilizationItemActionText="#STR_inediapain_stabilize_break";
-                FractureStabilizationItemActionAnimationId=59; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
-                FractureStabilizationItemQuantityPerUse=1;
+            // Tool for stabilizing broken limbs
+            IsFractureStabilizationItem=1;
+            FractureStabilizationItemAllowedLimbs[]={"head", "arms", "legs", "torso"};
+            FractureStabilizationItemShockReductionMultiplier = 1.5;
+            FractureStabilizationItemRegenerationMultiplier = 1.5;
+            FractureStabilizationItemActionTimeSeconds=10;
+            FractureStabilizationItemActionText="#STR_inediapain_stabilize_break";
+            FractureStabilizationItemActionAnimationId=59; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
+            FractureStabilizationItemQuantityPerUse=1;
 
-                // Tool for closing vanilla scratches
-                IsCutClosureItem=1;
-                CutClosureItemActionTimeSeconds=5;
-                CutClosureItemActionText="#STR_inediapain_remove_scratch";
-                CutClosureItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
-                CutClosureItemQuantityPerUse=5;
-            }
+            // Tool for closing vanilla scratches
+            IsCutClosureItem=1;
+            CutClosureItemActionTimeSeconds=5;
+            CutClosureItemActionText="#STR_inediapain_remove_scratch";
+            CutClosureItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
+            CutClosureItemQuantityPerUse=5;
         }
     }
-
-
+}
+```
 
 Naturally, these parameters can also be combined to create multitools.
 
 ### Troubleshooting
 
 If you need to make an item that does not have a consumption action consumable, you can add an Inedia consumption action to it, allowing it to provide various medication buffs described above. For example (just as an example), we can make "Firewood" an item that regenerates health as follows:
-
-    class CfgVehicles
+```cpp
+class CfgVehicles
+{
+    class Inventory_Base;
+    class Firewood: Inventory_Base
     {
-        class Inventory_Base;
-        class Firewood: Inventory_Base
+        class InediaPain
         {
-            class InediaPain
-            {
-                ShowTips=1;
+            ShowTips=1;
 
-                IsUsableItem=1;
-                UsableItemQuantityPerUse=1;
-                UsableItemActionText="#use";
+            IsUsableItem=1;
+            UsableItemQuantityPerUse=1;
+            UsableItemActionText="#use";
 
-                IsHealthRegenItem=1;
-                HealthRegenItemDurationSeconds=60;
-                HealthRegenItemRegenMultiplier=20;
-            }
+            IsHealthRegenItem=1;
+            HealthRegenItemDurationSeconds=60;
+            HealthRegenItemRegenMultiplier=20;
         }
     }
+}
+```
 
 Sometimes, a situation may arise where an item uses its own non-vanilla consumption actions. In this case, Inedia is unaware of these actions, and the parameters that grant the item various buffs will not work.
 
 This issue can only be resolved by radically removing all actions on the item except for Inedia-actions. This radical solution can be implemented using the following parameter:
-
-    class CfgVehicles
+```cpp
+class CfgVehicles
+{
+    class YourItemClass
     {
-        class YourItemClass
+        class InediaPain
         {
-            class InediaPain
-            {
-                ShowTips=1;
+            ShowTips=1;
 
-                EnableFlugegeheimen=1;
+            EnableFlugegeheimen=1;
 
-                // .. here will be properties of Inedia medications and medical tools ...
-            }
+            // .. here will be properties of Inedia medications and medical tools ...
         }
     }
+}
+```
 
 Keep in mind that after this, the item will lose all modded and vanilla actions, leaving only the Inedia actions and properties. These are the limitations of the Flugegeheimen, and it's up to you to decide whether to use this or implement everything through a script-based solution.
 
@@ -413,45 +418,46 @@ Keep in mind that after this, the item will lose all modded and vanilla actions,
 # Auxiliary methods in scripts that can influence the pain system.
 
 In order to enable the activation of different levels of painkillers based on specific logic, this modification introduces the following auxiliary methods that should be overridden and return true if the activation conditions for the desired painkiller action are met:
-
-    modded class InediaPain_Restrictions
+```cpp
+modded class InediaPain_Restrictions
+{
+    override static bool PainSystem_PainkillerLightEffectIsActive(PlayerBase player)
     {
-        override static bool PainSystem_PainkillerLightEffectIsActive(PlayerBase player)
-        {
-            /*
-            if ( #your conditions# ) {
-                // If the method returns true, it will be considered that the player is under the effect of light painkiller (minus 30% pain).
-                return true;
-            }
-            */
-
-            return false;
+        /*
+        if ( #your conditions# ) {
+            // If the method returns true, it will be considered that the player is under the effect of light painkiller (minus 30% pain).
+            return true;
         }
+        */
 
-        override static bool PainSystem_PainkillerMediumEffectIsActive(PlayerBase player)
-        {
-            /*
-            if ( #your conditions# ) {
-                // If the method returns true, it will be considered that the player is under the effect of medium painkiller (minus 50% pain).
-                return true;
-            }
-            */
-
-            return false;
-        }
-
-        override static bool PainSystem_PainkillerStrongEffectIsActive(PlayerBase player)
-        {
-            /*
-            if ( #your conditions# ) {
-                // If the method returns true, it will be considered that the player is under the effect of strong painkiller (minus 100% pain).
-                return true;
-            }
-            */
-
-            return false;
-        }
+        return false;
     }
+
+    override static bool PainSystem_PainkillerMediumEffectIsActive(PlayerBase player)
+    {
+        /*
+        if ( #your conditions# ) {
+            // If the method returns true, it will be considered that the player is under the effect of medium painkiller (minus 50% pain).
+            return true;
+        }
+        */
+
+        return false;
+    }
+
+    override static bool PainSystem_PainkillerStrongEffectIsActive(PlayerBase player)
+    {
+        /*
+        if ( #your conditions# ) {
+            // If the method returns true, it will be considered that the player is under the effect of strong painkiller (minus 100% pain).
+            return true;
+        }
+        */
+
+        return false;
+    }
+}
+```
 
 By default, painkillers statuses do not heal pain but only reduce their pain level by removing debuff symptoms.
 

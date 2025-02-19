@@ -29,16 +29,18 @@ To access admin commands and functions, you need to add your SteamID to the admi
 ⚠️ It's important that the SteamID is a string, otherwise, the configuration file will be completely ignored.
 
 ✅ Correct:
-
-    {
-        "AdminsSteamIds": ["77777777777777777", "78888888888888888"]
-    }
+```json
+{
+    "AdminsSteamIds": ["77777777777777777", "78888888888888888"]
+}
+```
 
 ❌ Incorrect:
-
-    {
-        "AdminsSteamIds": [77777777777777777, 78888888888888888]
-    }
+```json
+{
+    "AdminsSteamIds": [77777777777777777, 78888888888888888]
+}
+```
 
 After adding your SteamID, you will become an administrator, and if there are any errors in the configuration file, you will receive a notification about them in the game chat when joining the server as an administrator.
 
@@ -126,14 +128,15 @@ The parameter takes a boolean value, "0" or "1".
 Using this parameter, you can disable hints that players receive when performing actions involving medical items introduced by this mod. For example, medication effects and duration will not be displayed, and the success chance for surgical procedures will not be shown.
 
 This parameter disables all hints for all medical items. If you want to disable hints for a specific item only, use the game configuration file config.cpp:
-
-    class YourItemClass
+```cpp
+class YourItemClass
+{
+    class InediaPain
     {
-        class InediaPain
-        {
-            ShowTips=0;
-        }
+        ShowTips=0;
     }
+}
+```
 
 This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
@@ -272,16 +275,17 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 With this parameter, you can configure the shock damage per second that a player with injured hands will receive when performing various animated actions.
 
 Let’s break down how it works using next configuration as an example:
-
-    "Players": {
-        ...
-        "ArmsPainShockDamageActions": {
-            "all": 2,
-            "ActionMineRock": 4,
-            "ActionMineTree": 4
-        },
-        ...
+```json
+"Players": {
+    ...
+    "ArmsPainShockDamageActions": {
+        "all": 2,
+        "ActionMineRock": 4,
+        "ActionMineTree": 4
     },
+    ...
+},
+```
 
 In this configuration, for the actions ActionMineTree (tree cutting) and ActionMineRock (rock mining), the shock damage value is set to "4". This means that a character with a BADLY (red icon) level of pain in their hands will receive 4% shock damage per second while chopping wood.
 
