@@ -124,7 +124,7 @@ Thus, only change the vanilla values for fracture and deep wound durations, as w
 
 Now, regarding how to modify item properties or add your own items, this can be done by modifying the item class properties in the default `config.cpp` file file of your mod. In other words, you'll need to figure out how to create your own mod for DayZ, otherwise, there's no point in reading further.
 
-Also make sure to add "InediaPain" as a dependency so that your code overrides the default settings of "InediaPain":
+Also make sure to add "InediaPain" as a dependency so that your mod overrides the default settings of "InediaPain":
 ```cpp
 class CfgPatches {
     class YourModName {
