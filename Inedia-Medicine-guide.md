@@ -122,7 +122,18 @@ Alternatively, when treating a deep wound with vanilla bandages, which last for 
 
 Thus, only change the vanilla values for fracture and deep wound durations, as well as medications, if you are fully aware of what you're doing and confident you won't break the balance.
 
-Now, regarding how to modify item properties or add your own items, this can be done by modifying the item class properties in the default `config.cpp` file.
+Now, regarding how to modify item properties or add your own items, this can be done by modifying the item class properties in the default `config.cpp` file file of your mod. In other words, you'll need to figure out how to create your own mod for DayZ, otherwise, there's no point in reading further.
+
+Also make sure to add "InediaPain" as a dependency so that your code overrides the default settings of "InediaPain":
+```cpp
+class CfgPatches {
+    class YourModName {
+        ...
+        requiredAddons[] = {"InediaPain"};
+        ...
+    };
+};
+```
 
 ### Properties of medications
 
