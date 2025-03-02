@@ -170,7 +170,7 @@ When receiving damage from various creatures, the player can suffer deep wounds 
 * The _PainSystemNotificationsType_ parameter allows you to change the notification type for the deep wounds system (to in-game chat, pop-up, or disable notifications altogether).
 * How is the chance of receiving a deep wound calculated?
     * A deep wound cannot be inflicted on a limb that is 100% protected against blood damage. For example, it is impossible to cause a deep wound to the torso if the character is wearing a bulletproof vest.
-    * If blood damage occurs, then the chance of getting a deep wound is determined by the ammo used to inflict the damage, specifically the "CfgAmmo AmmoClass DamageApplied bleedThreshold" parameter. The chance of getting a deep wound is equal to [bleedThreshold * 100] percent.
+    * If blood damage occurs, the chance of getting a deep wound is determined by the ammo used to inflict the damage, specifically the "CfgAmmo AmmoClass DamageApplied bleedThreshold" parameter, as well as the blood damage, which depends on the equipment worn by the player. The chance of getting a deep wound is equal to [bleedThreshold * bloodDamage] percent.
     * The chance of infected causing deep wounds has been reduced by 3 times when dealing damage to the head and by 10 times when dealing damage to other parts of the body.
     * With the _PlayersDeepWoundChancesMultiplier_, _ZombiesDeepWoundChancesMultiplier_, _AnimalsDeepWoundChancesMultiplier_ parameters, you can influence the chance of getting a deep wound when taking damage from any type of creature.
 
