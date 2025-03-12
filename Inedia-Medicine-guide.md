@@ -19,6 +19,7 @@ To make dealing with debuffs and injuries from the pain system easier, this modi
 ![Vikasol-128](Vikasol-128.png)
 * Item class: _InediaPain_Vikasol_
 * Affects blood clotting, slowing any bleeding by 2 times and reducing blood loss during various procedures.
+* Increases deep wound regeneration by 2 times.
 * Duration: 300 seconds.
 
 ##### **Sorbifer Durules pills**
