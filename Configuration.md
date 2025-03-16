@@ -614,6 +614,8 @@ For example, setting the parameter to "0.5" will halve the chance, while setting
 
 Setting the parameter to "0" will prevent the creature from being able to inflict a deep wound on the player altogether.
 
+Keep in mind that this parameter only applies to melee attacks.
+
 This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
 ***
