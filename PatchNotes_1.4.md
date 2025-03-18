@@ -5,6 +5,31 @@ Now, the chance of receiving a deep wound will be calculated based on blood dama
 
 This change allows for the creation of armor that gives players a small chance of receiving deep wounds (and consequently bullet wounds with internal bleeding). To achieve this, you need to configure the armor parameter in config.cpp, setting "GlobalArmor -> Melee/Infected/Projectile -> Blood" to a value greater than "0" (>0%) but below "1" (<100%), for Projectile, below or equal "0.5" (<=50%). Keep in mind that for bullets (Projectile), the chance will only be calculated when blood damage is 50% or lower, otherwise, it will always be 100%. This is designed to prevent illogical situations where a bullet loses 20% of its blood damage due to distance and is then stopped by a jacket that provides another 20% reduction. So, if you want to configure the chance of receiving wounds from bullets, you must set the armor's "Blood" protection to no more than "0.5".
 
+You can read more about how to configure the character's armor to protect against pain system debuffs here:
+* https://github.com/ysaroka/InediaPain/wiki/FAQ#how-to-set-up-the-characters-armor-to-protect-against-pain-system-debuffs
+
+### ☑️ 2) Added flashing of the pain icon at critical pain level (>90%).
+Before this, players often didn't understand why their health was decreasing, as the critical pain level looked the same as the red level.
+Now, at the critical pain level, the pain icon will flash, making it clear to players why they are losing health and allowing them to address it by taking painkillers.
+
+Accordingly, visual guides have been updated to reflect this information:
+* EN: https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-EN
+* RU: https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-RU
+
+### ☑️ 3) Added a configuration parameter _HealthDrainWithRedPainLimbPerSecondPercent_.
+This parameter allows you to set HP loss for a character when the pain in their limb reaches the red zone (50%-90%). By default, this parameter is disabled.
+* https://github.com/ysaroka/InediaPain/wiki/Configuration#healthdrainwithredpainlimbpersecondpercent
+
+Additionally, the _HealthDrainWithOverPainedLimbPerSecondPercent_ parameter, which controls HP loss at a critical pain level (>90%), has been renamed to _HealthDrainWithCriticalPainLimbPerSecondPercent_, and its default value has been increased from "0.1" to "0.15", as now the character does not lose HP due to pain shock while unconscious and can therefore take painkillers in advance.
+
+You can always check what has changed in the default configuration file, which is updated after each modification update:
+* https://github.com/ysaroka/InediaPain/wiki/Default-configuration-file
+
+### ☑️ 4) Added support for the "Athletic -> StrongBones" perk from the "TerjeSkills" mod.
+Now, leveling up this skill will affect the chance of fractures, regardless of whether they are caused by creature damage or falling.
+
+By default, at max level, the skill reduces the chance of fractures by 75%. In my opinion, that's too much, but I didn't change anything - feel free to adjust this value as you see fit or leave it as is.
+
 ### ☑️ *) Fixes + Rebalance:
 - Fixed an issue where a character had a small chance of receiving a deep leg wound even from a minor fall. Now, a deep wound from falling can only occur if the shock damage from the fall exceeds 30% or if the player loses consciousness upon impact.
 - The _PlayersDeepWoundChancesMultiplier_ parameter now affects only melee damage to exclude its influence on the chance of causing a deep wound from character bullets, as bullets should almost always have a 100% chance of causing a deep wound.
