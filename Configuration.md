@@ -127,7 +127,7 @@ The parameter takes a boolean value, "0" or "1".
 
 Using this parameter, you can disable hints that players receive when performing actions involving medical items introduced by this mod. For example, medication effects and duration will not be displayed, and the success chance for surgical procedures will not be shown.
 
-This parameter disables all hints for all medical items. If you want to disable hints for a specific item only, use the game configuration file config.cpp:
+This parameter disables all hints for all medical items. If you want to disable hints for a specific item only, use the game configuration file `config.cpp`:
 ```cpp
 class YourItemClass
 {
@@ -166,13 +166,29 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 ***
 
-### HealthDrainWithOverPainedLimbPerSecondPercent
+### HealthDrainWithCriticalPainLimbPerSecondPercent
 
 The parameter takes a float value >=0.
 
 Using this parameter, you can specify the percentage of health a character will lose per second if their limb is damaged by more than 90%.
 
 This value is cumulative for each limb. For example, if it is set to 0.1%, then when both arms and legs are damaged by more than 90%, the total health loss rate would be 0.1% + 0.1% = 0.2% per second.
+
+Set this parameter to 0 to disable this mechanic.
+
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
+
+***
+
+### HealthDrainWithRedPainLimbPerSecondPercent
+
+The parameter takes a float value >=0.
+
+This parameter allows you to specify the percentage of health a character will lose per second if the pain in their limb is in the red zone, i.e., the limb is damaged from 50% to 90%.
+
+This value is cumulative for each limb. For example, if it is set to 0.1%, then when both arms and legs are damaged by more than 90%, the total health loss rate would be 0.1% + 0.1% = 0.2% per second.
+
+Set this parameter to 0 to disable this mechanic.
 
 This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 

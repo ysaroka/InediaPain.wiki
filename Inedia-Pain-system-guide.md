@@ -22,7 +22,9 @@ When damage is received, the corresponding icon appears at the bottom right of t
 
 Each limb has a percentage of pain ranging from 0% to 100%. When an pain is sustained to a limb, the percentage increases.
 
-The pain received by limbs depends on the character's armor, so it makes sense to wear a helmet and vest even on PvE servers to reduce pain and injuries. There is also the possibility to influence the resulting pain damage for any type of creatures using multipliers, parameters _PlayersPainDamageMultiplier_, _ZombiesPainDamageMultiplier_, _AnimalsPainDamageMultiplier_.
+The pain received by limbs depends on the character's armor, so it makes sense to wear a helmet and vest even on PvE servers to reduce pain and injuries. You can read about how to set up the character's armor to protect against pain system debuffs [here](FAQ#how-to-set-up-the-characters-armor-to-protect-against-pain-system-debuffs).
+
+There is also the possibility to influence the resulting pain damage for any type of creatures using multipliers, parameters _PlayersPainDamageMultiplier_, _ZombiesPainDamageMultiplier_, _AnimalsPainDamageMultiplier_.
 
 If you want to completely disable the pain system, set parameter _PainSystemIsActive_ to "0".
 
@@ -61,7 +63,8 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
     * When aiming, the character's arms lower after a certain duration (effect is influenced by fractures and bullets). A small amount of aiming time, which depends on the level of pain in the arms and the weight of the weapon. At the same time, it is still possible to hold the weapon from the hip, but shock regeneration will be disabled, and the player will take medium shock damage. While prone, the aforementioned debuffs will not apply, allowing for comfortable aiming and shooting. The arms lowering mechanic is disabled by the parameter _ArmsLowerWhenAimingWithPainedArms_;
     * If the percentage of arms pain exceeds 90% after receiving damage, then if the character takes aim, he will lower his arms. This mechanic is disabled by the parameter _ArmsLowerWhenOverPainedArmsReceivingHits_;
     * When performing various animated actions (crafting, reloading weapons, chopping wood, etc.), the character receives high shock damage (effect is influenced by fractures and bullets). You can adjust the shock damage of any action using the parameter _ArmsPainShockDamageActions_.
-    * If arms pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithOverPainedLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious;
+    * If arms pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
+    * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 90%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
 
 \* If the character is lying down, the debuff of lowering the weapon, as well as the debuffs from arm tremors, do not apply.
 
@@ -80,7 +83,8 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
 * ![pain-legs-red](pain-legs-red-32.png) **Level 3 (50-100%)**:
     * Very significant decrease in movement speed (~6-7 km/h – jogging) and the character cannot sprint and jump over high obstacles;
     * While moving, shock does not recover but is only consumed, 0.6% per second (effect is influenced by fractures and bullets). This mechanic is disabled by the parameter _ShockIfRunsWithPainedLegs_;
-    * If the legs pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithOverPainedLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious;
+    * If the legs pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
+    * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 90%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
 
 ## Torso pain
 * ![pain-torso-yellow](pain-torso-yellow-32.png) **Level 1 (10-30%)**:
@@ -92,7 +96,8 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
     * Medium decrease in movement speed (~10 km/h – jogging, ~15 km/h – sprinting);
     * 15% chance per second of completely draining stamina (effect is influenced by fractures and bullets);
     * If the percentage of torso pain exceeds 90% after receiving damage, the character will be forced to crouch. This mechanic is disabled by the parameter _CrouchWhenOverPainedTorsoReceivingHits_;
-    * If the torso pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithOverPainedLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious;
+    * If the torso pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
+    * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 90%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
 
 ## Head pain
 * ![pain-head-yellow](pain-head-yellow-32.png) **Level 1 (10-30%)**:
@@ -106,7 +111,8 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
     * With a 0.3% chance per second (effect is influenced by fractures and bullets), the player hears auditory hallucinations (infected sounds, gunfire, bullet whizzes). This mechanic is disabled by the parameter _AuditoryHallucinationsWithPainedHead_;
     * With a 0.2% chance per second (effect is influenced by fractures and bullets), the player might vomit, but it doesn't work if the character is in a resting pose. Vomiting mechanic is disabled by the parameter _VomitWithPainedHead_;
     * If the percentage of head pain exceeds 90% after receiving damage, the character loses consciousness for a long time. This mechanic is disabled by the parameter _UnconsciousWhenOverPainedHeadReceivingHits_.
-    * If the head pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithOverPainedLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious;
+    * If the head pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
+    * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 90%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
 
 \* If the pain damage to the head is greater than or equal to "5", then ambient sounds are muted by 70%, the player hears ringing in the ears, vision is blurred (for a duration of 2.5 to 10 seconds depending on the head protection and damage received), and movement speed is severely reduced (for a duration of 5 to 20 seconds depending on the head protection and damage received). The effects are activated no more than once every 60 seconds. Any of these effects can be turned off: _TinnitusWhenHeadReceivingHits_, _BlurWhenHeadReceivingHits_, _SoundAttenuationWhenHeadReceivingHits_, _MovementCoordinationImpairmentWhenHeadReceivingHits_.
 
