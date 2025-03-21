@@ -26,7 +26,7 @@ However, to avoid constantly checking the configuration file for errors, I recom
 
 This information is intended only for those who know how to override the vanilla game configuration through the `config.cpp` of their own mod. If you don't, you need to familiarize yourself with how to do this, as this information does not pertain to this mod.
 
-The pain system in this modification is built around the vanilla shock damage and vanilla blood damage mechanics. Therefore, by increasing the armor's defense in `config.cpp` against various types of damage, you also increase its protection against the pain system debuffs.
+The pain system in this modification is built around the vanilla `Shock` damage and vanilla `Blood` damage mechanics. Therefore, by increasing the armor's defense in `config.cpp` against various types of damage, you also increase its protection against the pain system debuffs.
 * Increasing armor's `Shock` damage protection will reduce the amount of pain damage the character receives on the limb with armor equipped, and will also indirectly lower the chances of a fracture.
 * Increasing armor's `Blood` damage protection will lower the chances of the character sustaining a deep wound in the limb with armor equipped. Consequently, this also reduces the chances of gunshot wounds and internal bleeding.
 
