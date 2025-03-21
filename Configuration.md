@@ -52,7 +52,7 @@ Also after adding the SteamID, the following testing commands (entered in the ga
 * **\iammo [playerName|playerSteamID]** - Activates unlimited ammo mode and also fills the current weapon in the player's hands with ammunition. If [playerName|playerSteamID] is not specified, the command will be executed for the current player;
 * **\icar** - The command spawns a car ("Hatchback_02_Blue") in the direction the player is looking, 3 meters away from them;
 * **\izmb [distance] [amount]** - The command removes all infected within a 1-kilometer radius around the player and spawns [amount] random low STR/DEF infected in the direction the player is looking, [distance] meters away from them.
-    * The parameters [distance] and [amount] are optional, if not specified, a [distance] = 10 and [amount] = 1 meters will be used;
+    * The parameters [distance] and [amount] are optional, if not specified, a [distance] = 10 meters and [amount] = 1 will be used;
 * **\izmbm [distance] [amount]** - Similar to the \izmb command, but spawns only medic zombies (medium STR/DEF).
 * **\izmbs [distance] [amount]** - Similar to the \izmb command, but spawns only military zombies (high STR/DEF).
 * **\iplayer [distance] [armor] [reversepain]** - The command removes all test players within a 1-kilometer radius around the player and spawns one test player in the direction the player is looking, [distance] meters away from them.
@@ -60,11 +60,11 @@ Also after adding the SteamID, the following testing commands (entered in the ga
     * The [reversepain] parameter also takes two values, "0" or "1". If set to 1, the spawned test player will have activated reverse pain damage against whoever inflicts damage upon them, if set to "0", such reverse damage will be disabled.
     * The parameters [distance], [armor], [reversepain] optional, if not specified, a [distance] = 10, [armor] = 1 and [reversepain] = 1 will be used;
 * **\iwolf [distance] [amount]** - The command removes all wolves within a 1-kilometer radius around the player and spawns [amount] wolves in the direction the player is looking, [distance] meters away from them.
-    * The parameters [distance] and [amount] are optional, if not specified, a [distance] = 10 and [amount] = 1 meters will be used;
+    * The parameters [distance] and [amount] are optional, if not specified, a [distance] = 10 meters and [amount] = 1 will be used;
 * **\ibear [distance] [amount]** - The command removes all bears within a 1-kilometer radius around the player and spawns [amount] bears in the direction the player is looking, [distance] meters away from them.
-    * The parameters [distance] and [amount] are optional, if not specified, a [distance] = 10 and [amount] = 1 meters will be used;
+    * The parameters [distance] and [amount] are optional, if not specified, a [distance] = 10 meters and [amount] = 1 will be used;
 * **\ideer [distance] [amount]** - The command removes all deers within a 1-kilometer radius around the player and spawns [amount] deers in the direction the player is looking, [distance] meters away from them.
-    * The parameters [distance] and [amount] are optional, if not specified, a [distance] = 10 and [amount] = 1 meters will be used;
+    * The parameters [distance] and [amount] are optional, if not specified, a [distance] = 10 meters and [amount] = 1 will be used;
 * **\iclear [radius]** - Removes all zombies, animals, test players, items and vehicles within a radius of [radius] meters around the player.
     * The [radius] parameter is optional, if not specified, a value of 500 meters will be used.
 
