@@ -28,7 +28,7 @@ You can always check what has changed in the default configuration file, which i
 ### ☑️ 4) Added support for the "Athletic -> StrongBones" perk from the "TerjeSkills" mod.
 Now, leveling up this skill will affect the chance of fractures, regardless of whether they are caused by creature damage or falling.
 
-By default, at max level, the skill reduces the chance of fractures by 75%. In my opinion, that's too much, but I didn't change anything - feel free to adjust this value as you see fit or leave it as is.
+By default, at max level, the skill reduces the chance of fractures by 75%. In my opinion, that's too much, but I didn't change anything, so feel free to adjust this value in the "TerjeSkills" settings at your discretion.
 
 ### ☑️ *) Fixes + Rebalance:
 - Fixed an issue where a character had a small chance of receiving a deep leg wound even from a minor fall. Now, a deep wound from falling can only occur if the shock damage from the fall exceeds 30% or if the player loses consciousness upon impact.
