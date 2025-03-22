@@ -109,6 +109,14 @@ To make dealing with debuffs and injuries from the pain system easier, this modi
 * Allows performing procedure for extracting bullets.
     * Chance to extract a bullet: self - 20%, assist - 30%, blood loss: 300 ml.
 
+##### **Small First Aid Kit**
+![FirstAid_Kit](FirstAid_Kit.png)
+* Small first aid kit for medicine aggregation, attaches to the player's belt instead of a canteen.
+
+##### **First Aid Case**
+![FirstAid_Case](FirstAid_Case.png)
+* Large medical case for medicine aggregation, attaches to the player's belt instead of a canteen.
+
 ***
 
 # Modifying the properties of current medications and medical items and adding custom ones
@@ -377,6 +385,103 @@ class CfgVehicles
 ```
 
 Naturally, these parameters can also be combined to create multitools.
+
+### How to make your custom item attachable to Inedia medkit slots
+Depending on the item type, you will need to add an association of this item with specific slots:
+```cpp
+class CfgVehicles
+{
+    class Inventory_Base;
+
+    // Tablets:
+    class YourTabletItem: Inventory_Base
+    {
+        inventorySlot[]+=
+        {
+            "InediaPain_Pills1",
+            "InediaPain_Pills2",
+            "InediaPain_Pills3",
+            "InediaPain_Pills4",
+            "InediaPain_Pills5",
+            "InediaPain_Pills6",
+            "InediaPain_Pills7",
+            "InediaPain_Pills8"
+        };
+    };
+
+    // Surgical Kits
+    class YourSurgicalKitItem: Inventory_Base
+    {
+        inventorySlot[]+=
+        {
+            "InediaPain_SurgicalKits1",
+            "InediaPain_SurgicalKits2"
+        };
+    };
+
+    // Splint Kits
+    class YourSplintKitItem: Inventory_Base
+    {
+        inventorySlot[]+=
+        {
+            "InediaPain_Splints1"
+        };
+    };
+
+    // Blood Supplies Items
+    class YourBloodSupplyItem: Inventory_Base
+    {
+        inventorySlot[]+=
+        {
+            "InediaPain_BloodSupplies1",
+            "InediaPain_BloodSupplies2",
+            "InediaPain_BloodSupplies3"
+        };
+    };
+
+    // Rags
+    class YourRagItem: Inventory_Base
+    {
+        inventorySlot[]+=
+        {
+            "Rags"
+        };
+    };
+
+    // Disinfectants
+    class YourDisinfectantItem: Inventory_Base
+    {
+        inventorySlot[]+=
+        {
+            "InediaPain_Disinfectants1"
+        };
+    };
+
+    // Bandages
+    class YourBandageItem: Inventory_Base
+    {
+        inventorySlot[]+=
+        {
+            "InediaPain_Bandages1",
+            "InediaPain_Bandages2",
+            "InediaPain_Bandages3",
+            "InediaPain_Bandages4"
+        };
+    };
+
+    // Injectors
+    class YourInjectorItem: Inventory_Base
+    {
+        inventorySlot[]+=
+        {
+            "InediaPain_Injectors1",
+            "InediaPain_Injectors2",
+            "InediaPain_Injectors3",
+            "InediaPain_Injectors4"
+        };
+    };
+}
+```
 
 ### Troubleshooting
 
