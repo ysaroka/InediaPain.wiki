@@ -1,4 +1,13 @@
-### ☑️ 1 Now, the amount of blood damage affects the chance of receiving a deep wound.
+### ☑️ 1) Added two Inedia medkits, medicine aggregators.
+Added a small medkit ("InediaPain_FirstAidKit") and a large case ("InediaPain_FirstAidCase"). Both medkits attach to the player's belt instead of a canteen.
+
+You can check their appearance and available slots on the Steam page of the "InediaPain" mod:
+https://steamcommunity.com/sharedfiles/filedetails/?id=3381261297
+
+You can also read here how to bind your own medical items to slots in these medkits:
+https://github.com/ysaroka/InediaPain/wiki/Inedia-Medicine-guide#how-to-make-your-custom-item-attachable-to-inedia-medkit-slots
+
+### ☑️ 2) Now, the amount of blood damage affects the chance of receiving a deep wound.
 Previously, a character would always receive a deep wound or a gunshot wound if blood damage exceeded 0%. This led to illogical situations where armor providing, for example, 80% protection against blood damage was no different from armor with zero protection.
 
 Now, the chance of receiving a deep wound will be calculated based on blood damage. This means that even armor that does not provide 100% protection against blood damage will have a certain chance to protect the character.
@@ -8,7 +17,7 @@ This change allows for the creation of armor that gives players a small chance o
 You can read more about how to configure the character's armor to protect against pain system debuffs here:
 * https://github.com/ysaroka/InediaPain/wiki/FAQ#how-to-set-up-the-characters-armor-to-protect-against-pain-system-debuffs
 
-### ☑️ 2) Added flashing of the pain icon at critical pain level (>90%).
+### ☑️ 3) Added flashing of the pain icon at critical pain level (>90%).
 Before this, players often didn't understand why their health was decreasing, as the critical pain level looked the same as the red level.
 Now, at the critical pain level, the pain icon will flash, making it clear to players why they are losing health and allowing them to address it by taking painkillers.
 
@@ -16,7 +25,7 @@ Accordingly, visual guides have been updated to reflect this information:
 * EN: https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-EN
 * RU: https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-RU
 
-### ☑️ 3) Added a configuration parameter _HealthDrainWithRedPainLimbPerSecondPercent_.
+### ☑️ 4) Added a configuration parameter _HealthDrainWithRedPainLimbPerSecondPercent_.
 This parameter allows you to set HP loss for a character when the pain in their limb reaches the red zone (50%-90%). By default, this parameter is disabled.
 * https://github.com/ysaroka/InediaPain/wiki/Configuration#healthdrainwithredpainlimbpersecondpercent
 
@@ -25,7 +34,7 @@ Additionally, the _HealthDrainWithOverPainedLimbPerSecondPercent_ parameter, whi
 You can always check what has changed in the default configuration file, which is updated after each modification update:
 * https://github.com/ysaroka/InediaPain/wiki/Default-configuration-file
 
-### ☑️ 4) Added support for the "Athletic -> StrongBones" perk from the "TerjeSkills" mod.
+### ☑️ 5) Added support for the "Athletic -> StrongBones" perk from the "TerjeSkills" mod.
 Now, leveling up this skill will affect the chance of fractures, regardless of whether they are caused by creature damage or falling.
 
 By default, at max level, the skill reduces the chance of fractures by 75%. In my opinion, that's too much, but I didn't change anything, so feel free to adjust this value in the "TerjeSkills" settings at your discretion.
