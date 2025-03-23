@@ -7,6 +7,8 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3381261297
 You can also read here how to bind your own medical items to slots in these medkits:
 https://github.com/ysaroka/InediaPain/wiki/Inedia-Medicine-guide#how-to-make-your-custom-item-attachable-to-inedia-medkit-slots
 
+The types have been updated, they are still located in the mod's root directory under the `types` folder.
+
 ### ☑️ 2) Now, the amount of blood damage affects the chance of receiving a deep wound.
 Previously, a character would always receive a deep wound or a gunshot wound if blood damage exceeded 0%. This led to illogical situations where armor providing, for example, 80% protection against blood damage was no different from armor with zero protection.
 
