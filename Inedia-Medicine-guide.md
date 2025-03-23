@@ -112,11 +112,13 @@ To make dealing with debuffs and injuries from the pain system easier, this modi
 ##### **Small First Aid Kit**
 ![FirstAid_Kit_Black](FirstAid_Kit_Black.png)
 ![FirstAid_Kit_White](FirstAid_Kit_White.png)
+* Item classes: FirstAid_Kit_Black, FirstAid_Kit_White
 * Small first aid kit for medicine aggregation, attaches to the player's belt instead of a canteen.
 
 ##### **First Aid Case**
 ![FirstAid_Case_Black](FirstAid_Case_Black.png)
 ![FirstAid_Case_White](FirstAid_Case_White.png)
+* Item classes: FirstAid_Case_Black, FirstAid_Case_White
 * Large medical case for medicine aggregation, attaches to the player's belt instead of a canteen.
 
 ***
