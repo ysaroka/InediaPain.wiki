@@ -2,10 +2,10 @@
 Added a small medkit and a large case, both medkits attach to the player's belt instead of a canteen.
 
 Added two color variants, black and white:
-* InediaPain_FirstAidKit_White
-* InediaPain_FirstAidKit_Black
-* InediaPain_FirstAidCase_White
-* InediaPain_FirstAidCase_Black
+* _InediaPain_FirstAidKit_White_
+* _InediaPain_FirstAidKit_Black_
+* _InediaPain_FirstAidCase_White_
+* _InediaPain_FirstAidCase_Black_
 
 You can check their appearance and available slots on the Steam page of the "InediaPain" mod:
 https://steamcommunity.com/sharedfiles/filedetails/?id=3381261297
