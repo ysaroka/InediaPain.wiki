@@ -10,6 +10,8 @@ Added two color variants, black and white:
 You can check their appearance and available slots on the Steam page of the "InediaPain" mod:
 https://steamcommunity.com/sharedfiles/filedetails/?id=3381261297
 
+![FirstAidKits](https://images.steamusercontent.com/ugc/47956727093609125/F0F3F6B2D293A7F75C0BFCCBA828FAF93825DF0F/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+
 You can also read here how to bind your own medical items to slots in these medkits:
 https://github.com/ysaroka/InediaPain/wiki/Inedia-Medicine-guide#how-to-make-your-custom-item-attachable-to-inedia-medkit-slots
 
