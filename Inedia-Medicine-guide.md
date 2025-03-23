@@ -110,11 +110,13 @@ To make dealing with debuffs and injuries from the pain system easier, this modi
     * Chance to extract a bullet: self - 20%, assist - 30%, blood loss: 300 ml.
 
 ##### **Small First Aid Kit**
-![FirstAid_Kit](FirstAid_Kit.png)
+![FirstAid_Kit_Black](FirstAid_Kit_Black.png)
+![FirstAid_Kit_White](FirstAid_Kit_White.png)
 * Small first aid kit for medicine aggregation, attaches to the player's belt instead of a canteen.
 
 ##### **First Aid Case**
-![FirstAid_Case](FirstAid_Case.png)
+![FirstAid_Case_Black](FirstAid_Case_Black.png)
+![FirstAid_Case_White](FirstAid_Case_White.png)
 * Large medical case for medicine aggregation, attaches to the player's belt instead of a canteen.
 
 ***
