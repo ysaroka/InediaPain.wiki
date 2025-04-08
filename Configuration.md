@@ -158,7 +158,7 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 ### PainHealingRatePerSecondPercent
 
-The parameter takes a float value >0.
+The parameter takes a float value >0 and <=100.
 
 With this parameter, you can specify the percentage by which any injured limb will heal every second.
 
@@ -168,7 +168,7 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 ### HealthDrainWithCriticalPainLimbPerSecondPercent
 
-The parameter takes a float value >=0.
+The parameter takes a float value >=0 and <=100.
 
 Using this parameter, you can specify the percentage of health a character will lose per second if their limb is damaged by more than 90%.
 
@@ -182,7 +182,7 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 ### HealthDrainWithRedPainLimbPerSecondPercent
 
-The parameter takes a float value >=0.
+The parameter takes a float value >=0 and <=100.
 
 This parameter allows you to specify the percentage of health a character will lose per second if the pain in their limb is in the red zone, i.e., the limb is damaged from 50% to 90%.
 
@@ -476,7 +476,7 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 ### LimbsBreakPainThresholdPercent
 
-This parameter accepts float values from "0" to "100".
+The parameter takes a float values >=0 and <=100.
 
 With this parameter, you can set the pain threshold of a limb, starting from which a fracture of the limb becomes possible after receiving damage.
 
