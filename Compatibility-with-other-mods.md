@@ -22,8 +22,8 @@ class CfgTerjeSkills {
 };
 ```
 
-### Syberia 1.0 and TerjeMedicine
-There is no point in using this mod together with Syberia 1.0 or TerjeMedicine, as these mods have their own pain and injury systems, and therefore are not supported.
+### Syberia Project (Syberia 1.0) and TerjeMedicine (Syberia 2.0)
+There is no point in using this mod together with "Syberia Project" or "TerjeMedicine", as these mods have their own pain and injury systems, and therefore are not supported.
 
 ### DayZ Expansion mods
 According to information from users, this mod is fully compatible with [DayZ-Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=2116151222) mod.
