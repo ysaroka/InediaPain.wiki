@@ -28,6 +28,7 @@ The "InediaPain" was implemented as a separate modification for those who wish t
 * 📄 [Configuration options](Configuration#configuration-options)
 * 🔐 [Admin privileges and commands](Configuration#admin-privileges-and-commands)
 * ❓ [FAQ](FAQ)
+* 🔗 [Compatibility with other mods](Compatibility-with-other-mods)
 * 🐞 [Reporting bugs](Reporting-bugs)
 * 📄 [Default configuration file](Default-configuration-file)
 * 📝 [Patch notes](PatchNotes)
