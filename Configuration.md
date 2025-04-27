@@ -582,6 +582,19 @@ These parameters are meaningless and will not work if the entire Inedia pain sys
 
 ***
 
+### LimbsDeepWoundConsciousBleedRateMultiplier
+### LimbsDeepWoundUnconsciousBleedRateMultiplier
+
+These parameters accepts float values from "0" to infinity.
+
+These parameters allow you to modify the bleed rate multiplier for deep wounds, with a separate parameter for unconscious characters.
+
+The default value is "1". This means that if you set the parameter value to "0.5", the bleed rate will be halved, and if you set it to "2", the bleed rate will be doubled.
+
+These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the deep wound system (parameter _LimbsDeepWoundSystemIsActive_) is disabled.
+
+***
+
 ### LimbsDeepWoundVanillaCutBleedRateMultiplier
 
 This parameter accepts float values from "0" to "1".
