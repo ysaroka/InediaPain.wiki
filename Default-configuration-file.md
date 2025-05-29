@@ -14,6 +14,7 @@
     "VehicleCollisionsPainMultiplier": 1.0,
     "FallPainMultiplier": 1.0,
     "ExplosionsPainMultiplier": 1.0,
+    "FireDamagePainMultiplier": 1.0,
     "UnconsciousWhenOverPainedHeadReceivingHits": 1,
     "CrouchWhenOverPainedTorsoReceivingHits": 1,
     "ArmsLowerWhenAimingWithPainedArms": 1,
