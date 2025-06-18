@@ -1,3 +1,14 @@
+# Contents
+
+* [Introduction](#introduction)
+* [List of medicine and changes to vanilla items that are already present in this modification](#list-of-medicine-and-changes-to-vanilla-items-that-are-already-present-in-this-modification)
+* [Modifying the properties of current medications and medical items and adding custom ones](#modifying-the-properties-of-current-medications-and-medical-items-and-adding-custom-ones)
+    * [Properties of medications](#properties-of-medications)
+    * [Properties of medical tools](#properties-of-medical-tools)
+    * [How to make your custom item attachable to Inedia medkit slots](#how-to-make-your-custom-item-attachable-to-inedia-medkit-slots)
+    * [Troubleshooting](#troubleshooting)
+* [Auxiliary methods in scripts that can influence the pain system](#auxiliary-methods-in-scripts-that-can-influence-the-pain-system)
+
 # Introduction
 
 In addition to the [pain system](Inedia-Pain-system-guide), this modification introduces a certain number of medications and medical tools that help counteract debuffs and injuries from the pain system, and also allows you to equip any vanilla or custom item and liquids with these properties.
@@ -536,7 +547,7 @@ Keep in mind that after this, the item will lose all modded and vanilla actions,
 
 ***
 
-# Auxiliary methods in scripts that can influence the pain system.
+# Auxiliary methods in scripts that can influence the pain system
 
 In order to enable the activation of different levels of painkillers based on specific logic, this modification introduces the following auxiliary methods that should be overridden and return true if the activation conditions for the desired painkiller action are met:
 ```cpp
