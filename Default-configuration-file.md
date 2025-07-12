@@ -36,6 +36,7 @@
     "MovementCoordinationImpairmentWhenHeadReceivingHits": 1,
     "PainArmsWhenHitWithoutGloves": 1,
     "ShockIfRunsWithPainedLegs": 1,
+    "ShockIfRunsWithPainedArms": 1,
     "ShockIfAttackingWithPainedArms": 1,
     "PlayersPainDisarmChancesMultiplier": 1.0,
     "ZombiesPainDisarmChancesMultiplier": 1.0,
