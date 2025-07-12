@@ -432,6 +432,16 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 ***
 
+### ShockIfRunsWithPainedArms
+
+The parameter takes a boolean value, "0" or "1".
+
+Using this parameter, you can disable shock damage that the character receives when carrying an item weighing more than 10 kg in damaged hands or when climbing a ladder with damaged hands (Inedia pain system).
+
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
+
+***
+
 ### ShockIfAttackingWithPainedArms
 
 The parameter takes a boolean value, "0" or "1".
