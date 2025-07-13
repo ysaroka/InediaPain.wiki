@@ -89,6 +89,7 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
     * When aiming, the character's arms lower after a certain duration (effect is influenced by fractures and bullets). A medium amount of aiming time, which depends on the level of pain in the arms and the weight of the weapon. At the same time, it is still possible to hold the weapon from the hip, but shock regeneration will be disabled, and the player will take medium shock damage. While prone, the aforementioned debuffs will not apply, allowing for comfortable aiming and shooting. The arms lowering mechanic is disabled by the parameter _ArmsLowerWhenAimingWithPainedArms_;
     * When performing various animated actions (crafting, reloading weapons, chopping wood, etc.), the character receives medium shock damage (effect is influenced by fractures and bullets). You can adjust the shock damage of any action using the parameter _ArmsPainShockDamageActions_.
     * If the character is carrying an item weighing more than 10 kg in their hands, they will receive shock damage starting at 1%, depending on the item's weight. This damage also varies based on whether the limb has a fracture or a bullet lodged in it. This mechanic is disabled by the parameter _ShockIfRunsWithPainedArms_;
+    * If a character climbs a ladder, they will receive 1% shock damage. This mechanic is disabled by the parameter _ShockIfRunsWithPainedArms_;
 
 * ![pain-arms-red](pain-arms-red-32.png) **Level 3 (50-100%)**:
     * Medium decrease in movement speed (~10 km/h – jogging, ~15 km/h – sprinting);
@@ -101,6 +102,7 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
     * If the percentage of arms pain exceeds 90% after receiving damage, then if the character takes aim, he will lower his arms. This mechanic is disabled by the parameter _ArmsLowerWhenOverPainedArmsReceivingHits_;
     * When performing various animated actions (crafting, reloading weapons, chopping wood, etc.), the character receives high shock damage (effect is influenced by fractures and bullets). You can adjust the shock damage of any action using the parameter _ArmsPainShockDamageActions_.
     * If the character is carrying an item weighing more than 10 kg in their hands, they will receive shock damage starting at 2%, depending on the item's weight. This damage also varies based on whether the limb has a fracture or a bullet lodged in it. This mechanic is disabled by the parameter _ShockIfRunsWithPainedArms_;
+    * If a character climbs a ladder, they will receive 2% shock damage. This mechanic is disabled by the parameter _ShockIfRunsWithPainedArms_;
     * If arms pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
     * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 90%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
 
@@ -117,10 +119,10 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
     * Medium decrease in movement speed (~10 km/h – jogging, ~15 km/h – sprinting);
 * ![pain-legs-orange](pain-legs-orange-32.png) **Level 2 (30-50%)**:
     * Significant decrease in movement speed (~8 km/h – jogging, ~11 km/h – sprinting) and the character cannot jump over high obstacles;
-    * While moving, shock does not recover but is only consumed, 0.3% per second (effect is influenced by fractures and bullets). This mechanic is disabled by the parameter _ShockIfRunsWithPainedLegs_;
+    * While moving, shock does not recover but is only consumed, 0.2% per second (effect is influenced by fractures, bullets and load weight). This mechanic is disabled by the parameter _ShockIfRunsWithPainedLegs_;
 * ![pain-legs-red](pain-legs-red-32.png) **Level 3 (50-100%)**:
     * Very significant decrease in movement speed (~6-7 km/h – jogging) and the character cannot sprint and jump over high obstacles;
-    * While moving, shock does not recover but is only consumed, 0.6% per second (effect is influenced by fractures and bullets). This mechanic is disabled by the parameter _ShockIfRunsWithPainedLegs_;
+    * While moving, shock does not recover but is only consumed, 0.4% per second (effect is influenced by fractures, bullets and load weight). This mechanic is disabled by the parameter _ShockIfRunsWithPainedLegs_;
     * If the legs pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
     * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 90%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
 
