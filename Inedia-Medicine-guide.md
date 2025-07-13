@@ -26,9 +26,9 @@ To make dealing with debuffs and injuries from the pain system easier, this modi
 * While active, increases health regeneration by 4 times.
 * Duration: 180 seconds.
 
-##### **Vikasol pills**
-![Vikasol-128](Vikasol-128.png)
-* Item class: _InediaPain_Vikasol_
+##### **Tranexam pills**
+![Tranexam-128](Tranexam-128.png)
+* Item class: _InediaPain_Tranexam_
 * Affects blood clotting, slowing any bleeding by 2 times and reducing blood loss during various procedures.
 * Increases deep wound regeneration by 2 times.
 * Duration: 300 seconds.
@@ -138,11 +138,11 @@ To make dealing with debuffs and injuries from the pain system easier, this modi
 
 I strongly recommend not changing the default duration of fractures and deep wounds (1800 seconds), as well as the duration and parameters of default medical items and medications, as they are perfectly balanced for treating injuries with a duration of 1800 seconds.
 
-For example, when consuming Vikasol (regen x2), the recovery time of a deep wound will be halved, which, in combination with a Hemostatic Dressing (regen x3), will give a recovery multiplier of 6 times, and the deep wound will heal in 1800 / 6 = 300 seconds, which is the duration of one Vikasol tablet.
+For example, when consuming Tranexam (regen x2), the recovery time of a deep wound will be halved, which, in combination with a Hemostatic Dressing (regen x3), will give a recovery multiplier of 6 times, and the deep wound will heal in 1800 / 6 = 300 seconds, which is the duration of one Tranexam tablet.
 
 The same applies to fractures: a tablet of Calcium hydroxyapatite combined with a Splint Kit will heal the fracture in 300 seconds, i.e., the time of one tablet's effect.
 
-Alternatively, when treating a deep wound with vanilla bandages, which last for 600 seconds and have a limb regeneration rate of 1.5, you will heal the deep wound with exactly 1 bandage and 2 Vikasol tablets, i.e., 1800 / (1.5 * 2) = 600 seconds (the duration of one bandage and two tablets).
+Alternatively, when treating a deep wound with vanilla bandages, which last for 600 seconds and have a limb regeneration rate of 1.5, you will heal the deep wound with exactly 1 bandage and 2 Tranexam tablets, i.e., 1800 / (1.5 * 2) = 600 seconds (the duration of one bandage and two tablets).
 
 Thus, only change the vanilla values for fracture and deep wound durations, as well as medications, if you are fully aware of what you're doing and confident you won't break the balance.
 
