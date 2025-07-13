@@ -18,8 +18,8 @@ As a result, "Vikasol" has been replaced with a drug that is much more appropria
 
 ### ☑️ 4) The visual guides of the Inedia pain system have been updated.
 "Vikasol" was replaced with "Tranexam", the information on preventing deep wounds, gunshot wounds, and internal bleeding (the "Recovery" column) was optimized, duplicate information removed, and all changes to the pain system affected by this update were reflected:
-EN: https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-EN
-RU: https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-RU
+* EN: https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-EN
+* RU: https://github.com/ysaroka/InediaPain/wiki/Inedia-Pain-System-Visual-Guide-RU
 
 On the same pages, links have also been added to download the guides in .docx (Microsoft Word) format, for your convenience in making edits - especially if you've made changes to any of the Inedia pain system mechanics.
 
