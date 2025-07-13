@@ -770,9 +770,3 @@ This parameters is meaningless and will not work if the blood system (parameter 
 # You can use this mod on your server, but repack and re-uploading is not allowed.
 
 Copyright [johnkind](https://steamcommunity.com/id/johnkind/). This item is not authorized for posting on Steam, except under the Steam account [johnkind](https://steamcommunity.com/id/johnkind/).
-
----
-
-Test
-
-[Inedia-Pain-System-Visual-Guide-RU Docx](<Inedia Pain System Visual Guide-RU.docx>)
