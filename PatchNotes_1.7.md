@@ -13,7 +13,7 @@ As a result, "Vikasol" has been replaced with a drug that is much more appropria
 "Tranexam" uses the class _InediaPain_Tranexam_, but for backward compatibility, the class _InediaPain_Vikasol_ has been retained. _InediaPain_Vikasol_ fully inherits from _InediaPain_Tranexam_, so if you prefer, you don’t need to change anything on the server - any existing _InediaPain_Vikasol_ medications will appear as "Tranexam" and function accordingly.
 
 ### ☑️ 3) Small improvements to the Inedia pain system.
-- Now, if a character is carrying an item heavier than 10 kg in their hands and has moderate or severe arm pain, they will receive shock damage. This damage naturally increases if the limb is fractured or has bullets lodged in it. This can be disabled using the _ShockIfRunsWithPainedArms_ parameter.
+- Now, if a character moves while carrying an item weighing more than 10 kg in their hands and has moderate or severe arm pain, they will receive shock damage based on the item's weight. This damage also naturally increases if the limb is fractured or has bullets lodged in it. This behavior can be disabled using the _ShockIfRunsWithPainedArms_ parameter.
 - Now, when climbing a ladder, a character with moderate or severe arm/leg pain will receive shock damage based on the pain level. This damage is naturally increased by fractures and bullets in the limb. This can be disabled using the _ShockIfRunsWithPainedArms_ parameter.
 - Added the effect of the character's load weight on shock damage received while moving with leg pain. This effect is negligible for weights up to 20 kg, moderate for 20–40 kg, and very strong (growing exponentially) for weights above 40 kg.
 
