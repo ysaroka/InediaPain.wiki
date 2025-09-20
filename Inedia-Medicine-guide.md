@@ -79,7 +79,7 @@ To make dealing with debuffs and injuries from the pain system easier, this modi
 * Reduces pain level by 100% while active, but does not heal the pain.
 * Allows performing the procedure of stitching a deep wound, extracting a bullet, and stopping internal bleeding.
 * While active, increases health regeneration by 20 times.
-* Duration: 60 seconds.
+* Duration: 90 seconds.
 
 ##### **Painkillers (Codeine)**
 ![Painkillers-128](Painkillers-128.png)
@@ -123,13 +123,15 @@ To make dealing with debuffs and injuries from the pain system easier, this modi
 ##### **Small First Aid Kit**
 ![FirstAid_Kit_Black](FirstAid_Kit_Black.png)
 ![FirstAid_Kit_White](FirstAid_Kit_White.png)
-* Item classes: _InediaPain_FirstAidKit_Black_, _InediaPain_FirstAidKit_White_
+![FirstAid_Kit_Camouflage](FirstAid_Kit_Camouflage.png)
+* Item classes: _InediaPain_FirstAidKit_Black_, _InediaPain_FirstAidKit_White_, _InediaPain_FirstAidKit_Camouflage_
 * Small first aid kit for medicine aggregation, attaches to the player's belt instead of a canteen.
 
 ##### **First Aid Case**
 ![FirstAid_Case_Black](FirstAid_Case_Black.png)
 ![FirstAid_Case_White](FirstAid_Case_White.png)
-* Item classes: _InediaPain_FirstAidCase_Black_, _InediaPain_FirstAidCase_White_
+![FirstAid_Case_Camouflage](FirstAid_Case_Camouflage.png)
+* Item classes: _InediaPain_FirstAidCase_Black_, _InediaPain_FirstAidCase_White_, _InediaPain_FirstAidCase_Camouflage_
 * Large medical case for medicine aggregation, attaches to the player's belt instead of a canteen.
 
 ***
@@ -548,6 +550,128 @@ Keep in mind that after this, the item will lose all modded and vanilla actions,
 ***
 
 # Auxiliary methods in scripts that can influence the pain system
+
+If you have your own character skill system and want to link certain medical skills to the Inedia medicine system (for example, to influence the success chances or duration of surgeries or bandaging), you can use the following methods for these purposes by overriding them and connecting them to your skills:
+```cpp
+modded class InediaPain_Restrictions
+{
+// INTERNAL BLEEDING CLOSURE SURGERY MODIFICATION ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    override static float PainSystem_ModifyInternalBleedingClosureSurgeryActionTime(PlayerBase player, ItemBase item, float defaultActionTimeSeconds)
+    {
+        /*
+            By overriding this method in your modification, you can influence the time required to perform the surgery based on your own conditions.
+            For example, you can reduce the surgery time by half like this:
+            if ( #your conditions# ) {
+                return defaultActionTimeSeconds / 2;
+            }
+        */
+
+        return defaultActionTimeSeconds;
+    }
+    override static float PainSystem_ModifyInternalBleedingClosureSurgerySuccessChance(PlayerBase player, ItemBase item, float defaultSuccessChancePercent)
+    {
+        /*
+            By overriding this method in your modification, you can influence the chance of performing the surgery based on your own conditions.
+            For example, you can increase the chance of a successful surgery by 10% like this:
+            if ( #your conditions# ) {
+                return defaultSuccessChancePercent + 10;
+            }
+        */
+
+        return defaultSuccessChancePercent;
+    }
+    override static void PainSystem_InternalBleedingClosureSurgeryEndEvent(PlayerBase player, ItemBase item, bool surgeryStatus, bool hasSepsis)
+    {
+        // This event is triggered after the surgery is completed.
+        // You cannot modify the method’s parameters, but you can add any conditions you need based on their values.
+        // For example, you can increase player medical skill experience or apply negative effects if the condition for acquiring sepsis is met.
+    }
+
+// DEEP WOUND CLOSURE SURGERY MODIFICATION ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    override static float PainSystem_ModifyDeepWoundClosureSurgeryActionTime(PlayerBase player, ItemBase item, float defaultActionTimeSeconds)
+    {
+        /*
+            By overriding this method in your modification, you can influence the time required to perform the surgery based on your own conditions.
+            For example, you can reduce the surgery time by half like this:
+            if ( #your conditions# ) {
+                return defaultActionTimeSeconds / 2;
+            }
+        */
+
+        return defaultActionTimeSeconds;
+    }
+    override static float PainSystem_ModifyDeepWoundClosureSurgerySuccessChance(PlayerBase player, ItemBase item, float defaultSuccessChancePercent)
+    {
+        /*
+            By overriding this method in your modification, you can influence the chance of performing the surgery based on your own conditions.
+            For example, you can increase the chance of a successful surgery by 10% like this:
+            if ( #your conditions# ) {
+                return defaultSuccessChancePercent + 10;
+            }
+        */
+
+        return defaultSuccessChancePercent;
+    }
+    override static void PainSystem_DeepWoundClosureSurgeryEndEvent(PlayerBase player, ItemBase item, bool surgeryStatus, bool hasSepsis)
+    {
+        // This event is triggered after the surgery is completed.
+        // You cannot modify the method’s parameters, but you can add any conditions you need based on their values.
+        // For example, you can increase player medical skill experience or apply negative effects if the condition for acquiring sepsis is met.
+    }
+
+// EXTRACT BULLET SURGERY MODIFICATION ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    override static float PainSystem_ModifyExtractBulletSurgeryActionTime(PlayerBase player, ItemBase item, float defaultActionTimeSeconds)
+    {
+        /*
+            By overriding this method in your modification, you can influence the time required to perform the surgery based on your own conditions.
+            For example, you can reduce the surgery time by half like this:
+            if ( #your conditions# ) {
+                return defaultActionTimeSeconds / 2;
+            }
+        */
+
+        return defaultActionTimeSeconds;
+    }
+    override static float PainSystem_ModifyExtractBulletSurgerySuccessChance(PlayerBase player, ItemBase item, float defaultSuccessChancePercent)
+    {
+        /*
+            By overriding this method in your modification, you can influence the chance of performing the surgery based on your own conditions.
+            For example, you can increase the chance of a successful surgery by 10% like this:
+            if ( #your conditions# ) {
+                return defaultSuccessChancePercent + 10;
+            }
+        */
+
+        return defaultSuccessChancePercent;
+    }
+    override static void PainSystem_ExtractBulletSurgeryEndEvent(PlayerBase player, ItemBase item, bool surgeryStatus, bool hasSepsis)
+    {
+        // This event is triggered after the surgery is completed.
+        // You cannot modify the method’s parameters, but you can add any conditions you need based on their values.
+        // For example, you can increase player medical skill experience or apply negative effects if the condition for acquiring sepsis is met.
+    }
+
+// DEEP WOUND BANDAGE MODIFICATION ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    override static float PainSystem_ModifyDeepWoundBandageActionTime(PlayerBase player, ItemBase item, float defaultActionTimeSeconds)
+    {
+        /*
+            By overriding this method in your modification, you can influence the time it takes to bandage deep wounds based on your own conditions.
+            For example, you can reduce the time by half like this:
+            if ( #your conditions# ) {
+                return defaultActionTimeSeconds / 2;
+            }
+        */
+
+        return defaultActionTimeSeconds;
+    }
+    override static void PainSystem_DeepWoundBandageEndEvent(PlayerBase player, ItemBase item, bool hasSepsis)
+    {
+        // This method is called after a deep wound has been bandaged.
+        // You cannot modify the method’s parameters, but you can add any conditions you need based on their values.
+        // For example, you can increase player medical skill experience or apply negative effects if the condition for acquiring sepsis is met.
+    }
+}
+```
 
 In order to enable the activation of different levels of painkillers based on specific logic, this modification introduces the following auxiliary methods that should be overridden and return true if the activation conditions for the desired painkiller action are met:
 ```cpp

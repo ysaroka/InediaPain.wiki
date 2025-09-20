@@ -400,6 +400,16 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 ***
 
+### WeaponSwayWhenHeadReceivingHits
+
+The parameter takes a boolean value, "0" or "1".
+
+With this parameter, you can disable the weapon sway effect that occurs when the player receives stunning head damage (Inedia pain system). The weapon will otherwise sway at a fixed speed while the player is stunned.
+
+This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
+
+***
+
 ### MovementCoordinationImpairmentWhenHeadReceivingHits
 
 The parameter takes a boolean value, "0" or "1".
@@ -436,7 +446,7 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 The parameter takes a boolean value, "0" or "1".
 
-Using this parameter, you can disable shock damage that the character receives when carrying an item weighing more than 10 kg in damaged hands or when climbing a ladder with damaged hands (Inedia pain system).
+Using this parameter, you can disable shock damage that the character receives when carrying an item weighing more than 10 kg in damaged hands or when climbing a ladder with damaged hands (Inedia pain system) or when crawling prone.
 
 This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
@@ -554,6 +564,16 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 The parameter takes a boolean value, "0" or "1".
 
 If this parameter is enabled, then upon a head break (extended Inedia break system), the character will have a small chance to lose consciousness at any moment.
+
+These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the extended fracture system (parameter _LimbsBreakSystemIsActive_) is disabled.
+
+***
+
+### DisableVanillaBrokenLegWalk
+
+The parameter takes a boolean value, "0" or "1".
+
+In the vanilla game, the character has the ability to walk with a broken leg. This option allows you to disable that ability.
 
 These parameters are meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled or the extended fracture system (parameter _LimbsBreakSystemIsActive_) is disabled.
 
