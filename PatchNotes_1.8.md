@@ -11,7 +11,7 @@
 - The description of the medication "Sorbifer Durules" has been slightly modified, as the phrase "... support healing processes ..." was misleading, suggesting that the medication restores overall health or heals wounds. In reality, the medication only accelerates blood recovery.
 - The duration of Morphine's effect has been changed from 60 to 90 seconds, as the 60-second duration was often insufficient for performing a complex surgery to stop internal bleeding.
 - Added support for "DayZ-Bicycle" mod. Now, if the character has leg pain, they will receive shock damage while pedaling, depending on the level of pain, the presence of a fracture, and the quality of the splint, similar to the default running mechanic.
-- Now removing a leaking bandage takes priority over removing a regular bandage, which will help prevent situations where players accidentally removed an effective bandage instead of the leaking one.
+- Now removing a leaking bandage takes priority over removing a regular bandage, which will help prevent situations where players accidentally removed an effective bandage instead of the leaking one. Additionally, the action text for removing a leaking bandage has been changed to "Remove the **leaking** bandage" so that players understand what happened to their treated wound and why the bandage needs to be removed.
 
 ⚠️ Visual guides for the Inedia pain system have been updated:
 - Morphine duration changed: 60 sec → 90 sec
