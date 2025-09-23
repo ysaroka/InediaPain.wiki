@@ -316,7 +316,7 @@ class CfgVehicles
 
             // Health regeneration
             IsHealthRegenItem=1;
-            HealthRegenItemDurationSeconds=60;
+            HealthRegenItemDurationSeconds=90;
             HealthRegenItemRegenMultiplier=20;
         }
     }
@@ -518,7 +518,7 @@ class CfgVehicles
             UsableItemActionText="#use";
 
             IsHealthRegenItem=1;
-            HealthRegenItemDurationSeconds=60;
+            HealthRegenItemDurationSeconds=90;
             HealthRegenItemRegenMultiplier=20;
         }
     }
