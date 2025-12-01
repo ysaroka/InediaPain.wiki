@@ -2,6 +2,8 @@
 As experience has shown, the torso pain was not a very strong debuff, especially on servers with high stamina regeneration multipliers (stamina recovered very quickly between reset intervals).
 Therefore, stamina regeneration has been disabled for a certain number of seconds after a reset. By default, this value is `10` seconds, and it can be changed using the parameter [DisableStaminaRegenWhenTorsoPainDurationSeconds](https://github.com/ysaroka/InediaPain/wiki/Configuration#disablestaminaregenwhentorsopaindurationseconds).
 
+Due to this change, the chances of stamina depletion were reduced from 5%–15% per second to 3%–10% per second.
+
 ### ☑️ 2) Changes to weapon sway mechanics with injured hands.
 According to feedback from some mod users, the weapon sway with injured player hands was too intense and unrealistic. Therefore, small adjustments have been made to this mechanic:
 * The sway frequency on both axes has been reduced by 25%, making the movement slightly slower and smoother.
