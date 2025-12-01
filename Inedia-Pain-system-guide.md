@@ -138,6 +138,8 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
     * If the torso pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
     * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 90%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
 
+\* After the stamina reset occurs, its regeneration is frozen for 10 seconds. You can change this duration using the _DisableStaminaRegenWhenTorsoPainDurationSeconds_ parameter.
+
 ## Head pain
 * ![pain-head-yellow](pain-head-yellow-32.png) **Level 1 (10-30%)**:
     * With a 0.1% chance per second (effect is influenced by fractures and bullets), the player hears auditory hallucinations (infected sounds, gunfire, bullet whizzes). This mechanic is disabled by the parameter _AuditoryHallucinationsWithPainedHead_;

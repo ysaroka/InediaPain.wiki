@@ -39,6 +39,7 @@
     "ShockIfRunsWithPainedLegs": 1,
     "ShockIfRunsWithPainedArms": 1,
     "ShockIfAttackingWithPainedArms": 1,
+    "DisableStaminaRegenWhenTorsoPainDurationSeconds": 10.0,
     "PlayersPainDisarmChancesMultiplier": 1.0,
     "ZombiesPainDisarmChancesMultiplier": 1.0,
     "AnimalsPainDisarmChancesMultiplier": 1.0,
