@@ -127,13 +127,13 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
 
 ## Torso pain
 * ![pain-torso-yellow](pain-torso-yellow-32.png) **Level 1 (10-30%)**:
-    * 3% chance per second of completely draining stamina (effect is influenced by fractures and bullets);
+    * 2% chance per second of completely draining stamina (effect is influenced by fractures and bullets);
 * ![pain-torso-orange](pain-torso-orange-32.png) **Level 2 (30-50%)**
     * Slight decrease in movement speed (~12 km/h – jogging, ~20 km/h – sprinting);
-    * 6% chance per second of completely draining stamina (effect is influenced by fractures and bullets);
+    * 5% chance per second of completely draining stamina (effect is influenced by fractures and bullets);
 * ![pain-torso-red](pain-torso-red-32.png) **Level 3 (50-100%)**:
     * Slight decrease in movement speed (~12 km/h – jogging, ~20 km/h – sprinting);
-    * 10% chance per second of completely draining stamina (effect is influenced by fractures and bullets);
+    * 8% chance per second of completely draining stamina (effect is influenced by fractures and bullets);
     * If the percentage of torso pain exceeds 90% after receiving damage, the character will be forced to crouch. This mechanic is disabled by the parameter _CrouchWhenOverPainedTorsoReceivingHits_;
     * If the torso pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
     * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 90%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
