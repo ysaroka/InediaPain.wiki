@@ -1,6 +1,9 @@
 # Contents
 
 * [Introduction](#introduction)
+    * Visual guide for the Inedia Pain System:
+        * [EN](Inedia-Pain-System-Visual-Guide-EN)
+        * [RU](Inedia-Pain-System-Visual-Guide-RU)
 * [Brief overview and main configuration parameters](#brief-overview-and-main-configuration-parameters)
 
 * [Pain system](#pain-system)
