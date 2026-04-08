@@ -29,3 +29,5 @@ To summarize, I don’t know how these bots are implemented - but on my side I a
 - Added the ability to disable the _LimbsBulletTimeToSecondStageSeconds_ mechanic by setting this parameter’s value to `-1`.
 - Fixed a minor desynchronization issue with the leaking bandage icon, which caused it to remain visible for 1–2 seconds after a wound was bandaged.
 - The swing amplitude of the weapon when experiencing hand pain has been slightly increased.
+
+You can always check what has changed in the [Default configuration file](Default-configuration-file), which is updated after each modification update. You can also view the configuration file DIFF between the latest versions [here](https://www.diffchecker.com/dFLhzSg4/).
