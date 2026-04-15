@@ -8,7 +8,7 @@ In addition to the pain system, this modification introduces a [medical system](
 
 Additionally, this modification introduces visual effects such as blood, dripping from wounds, blood splatters, and blood pools after death, all of which depend on the damage taken, the weapon type, and the nature of the injury.
 
-If you don’t need the pain system but only the blood effects mechanics, or vice versa, you can enable/disable them separately (parameters _PainSystemIsActive_ and _BloodSystemIsActive_).
+If you don’t need the pain system but only the blood effects mechanics, or vice versa, you can enable/disable them separately (parameters [PainSystemIsActive](Configuration#painsystemisactive) and [BloodSystemIsActive](Configuration#bloodsystemisactive)).
 
 The system is called the pain system because pain is the cornerstone of the entire system and affects the debuffs. The more intense the pain in a limb, the worse and stronger the debuffs. Various types of injuries (deep wounds, fractures, bullet wounds) in themselves cause almost no debuffs, but they affect the pain level and can exacerbate pain-related debuffs. However, if there is no pain (for example, under the effect of painkillers), there will be no debuffs from this injuries.
 
