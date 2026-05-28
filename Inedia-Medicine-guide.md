@@ -167,7 +167,7 @@ For example, this is how you can make any edible item a painkiller of any level:
 ```cpp
 class CfgVehicles
 {
-    class PainkillerLightItemClass
+    class YourCustomPainkillerLightItemClass
     {
         class InediaPain
         {
@@ -178,7 +178,7 @@ class CfgVehicles
         }
     }
 
-    class PainkillerMediumItemClass
+    class YourCustomPainkillerMediumItemClass
     {
         class InediaPain
         {
@@ -189,7 +189,7 @@ class CfgVehicles
         }
     }
 
-    class PainkillerStrongItemClass
+    class YourCustomPainkillerStrongItemClass
     {
         class InediaPain
         {
@@ -208,7 +208,7 @@ This is how you can make any item a blood regenerating item:
 ```cpp
 class CfgVehicles
 {
-    class BloodRegenItemClass
+    class YourCustomBloodRegenItemClass
     {
         class InediaPain
         {
@@ -226,7 +226,7 @@ Properties can be combined, for example, to create an item that regenerates bloo
 ```cpp
 class CfgVehicles
 {
-    class PainkillerStrongBloodRegenItemClass
+    class YourCustomPainkillerStrongBloodRegenItemClass
     {
         class InediaPain
         {
@@ -272,7 +272,7 @@ Here is the full list of properties that you can assign to items or liquids:
 ```cpp
 class CfgVehicles
 {
-    class YourItemClass
+    class YourCustomItemClass
     {
         class InediaPain
         {
@@ -329,7 +329,7 @@ Similar to medications, you can add properties to any of your items that allow t
 ```cpp
 class CfgVehicles
 {
-    class YourItemClass
+    class YourCustomItemClass
     {
         class InediaPain
         {
@@ -411,7 +411,7 @@ class CfgVehicles
     class Inventory_Base;
 
     // Tablets:
-    class YourTabletItem: Inventory_Base
+    class YourCustomTabletItem: Inventory_Base
     {
         inventorySlot[]+=
         {
@@ -427,7 +427,7 @@ class CfgVehicles
     };
 
     // Surgical Kits
-    class YourSurgicalKitItem: Inventory_Base
+    class YourCustomSurgicalKitItem: Inventory_Base
     {
         inventorySlot[]+=
         {
@@ -437,7 +437,7 @@ class CfgVehicles
     };
 
     // Splint Kits
-    class YourSplintKitItem: Inventory_Base
+    class YourCustomSplintKitItem: Inventory_Base
     {
         inventorySlot[]+=
         {
@@ -446,7 +446,7 @@ class CfgVehicles
     };
 
     // Blood Supplies Items
-    class YourBloodSupplyItem: Inventory_Base
+    class YourCustomBloodSupplyItem: Inventory_Base
     {
         inventorySlot[]+=
         {
@@ -457,7 +457,7 @@ class CfgVehicles
     };
 
     // Rags
-    class YourRagItem: Inventory_Base
+    class YourCustomRagItem: Inventory_Base
     {
         inventorySlot[]+=
         {
@@ -466,7 +466,7 @@ class CfgVehicles
     };
 
     // Disinfectants
-    class YourDisinfectantItem: Inventory_Base
+    class YourCustomDisinfectantItem: Inventory_Base
     {
         inventorySlot[]+=
         {
@@ -475,7 +475,7 @@ class CfgVehicles
     };
 
     // Bandages
-    class YourBandageItem: Inventory_Base
+    class YourCustomBandageItem: Inventory_Base
     {
         inventorySlot[]+=
         {
@@ -487,7 +487,7 @@ class CfgVehicles
     };
 
     // Injectors
-    class YourInjectorItem: Inventory_Base
+    class YourCustomInjectorItem: Inventory_Base
     {
         inventorySlot[]+=
         {
@@ -531,7 +531,7 @@ This issue can only be resolved by radically removing all actions on the item ex
 ```cpp
 class CfgVehicles
 {
-    class YourItemClass
+    class YourCustomItemClass
     {
         class InediaPain
         {
