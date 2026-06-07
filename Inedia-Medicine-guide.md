@@ -717,7 +717,7 @@ modded class InediaPain_Restrictions
 
 By default, painkillers statuses do not heal pain but only reduce their pain level by removing debuff symptoms.
 
-However, if you need to heal pain, use the method:
+#### However, if you need to heal pain, use the method:
 
 _PlayerBase.InediaPain_GetPainManager().AddPainPercentForLimb(string limb, float value)_:
 * _limb_ => "head", "arms", "legs", "torso";
