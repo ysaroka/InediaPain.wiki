@@ -160,7 +160,7 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 The parameter takes a float value >0 and <=100.
 
-With this parameter, you can specify the percentage by which any injured limb will heal every second.
+With this parameter, you can specify the percentage by which the pain in the injured limb will decrease every second.
 
 This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
