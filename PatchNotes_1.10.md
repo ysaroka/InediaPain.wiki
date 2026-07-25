@@ -31,3 +31,9 @@ To summarize, I don’t know how these bots are implemented - but on my side I a
 - The swing amplitude of the weapon when experiencing hand pain has been slightly increased.
 
 You can always check what has changed in the [Default configuration file](Default-configuration-file), which is updated after each modification update. You can also view the configuration file DIFF between the latest versions [here](https://www.diffchecker.com/dFLhzSg4/).
+
+### ☑️ *) 🔥 Hotfixes (25.07.2026):
+- Added stomach content clearing after vomiting, but only when it is caused by Inedia, vanilla triggers remain unchanged. It appears to be an issue or feature of the vanilla game after a certain update. However, in my opinion, it shouldn't work like this: after vomiting, the stomach contents should be emptied instead of continuing to restore food/water values. In vanilla mechanics, the issue is most noticeable when trying to eat or drink more than the stomach can hold. The BI report is [here](https://feedback.bistudio.com/T199924), they might fix it someday.
+- Fixed a compatibility issue with `VPP` that prevented Inedia debuffs from being removed when healing the character using the "J" key.
+- Fixed an issue where phantom gunshot sounds from certain weapons, triggered by head pain, were not being played.
+- Now, if the `Inedia Pain System` triggers vomiting, its animation will not be queued (only the food/water loss effect will remain). Previously, if a character vomited while inside a vehicle, on a ladder, or while swimming, the animation would be queued and only played after the character finished the current animation, for example, after getting out of the vehicle.
