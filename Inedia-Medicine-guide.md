@@ -551,6 +551,8 @@ Keep in mind that after this, the item will lose all modded and vanilla actions,
 
 # Auxiliary methods in scripts that can influence the pain system
 
+> This section should only be read if you are familiar with modding, know how to create your own mod, and have a basic understanding of scripting. Otherwise, you should first learn these fundamentals before continuing.
+
 If you have your own character skill system and want to link certain medical skills to the Inedia medicine system (for example, to influence the success chances or duration of surgeries or bandaging), you can use the following methods for these purposes by overriding them and connecting them to your skills:
 ```cpp
 modded class InediaPain_Restrictions
