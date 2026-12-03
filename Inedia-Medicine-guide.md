@@ -92,7 +92,7 @@ To make dealing with debuffs and injuries from the pain system easier, this modi
 ![Vodka-128](Vodka-128.png)
 * Reduces pain level by 30% while active, but does not heal the pain.
 * Allows performing the procedure of stitching a deep wound.
-* Duration: 120 seconds per liter.
+* Duration: 300 seconds per liter.
 
 ##### **Sewing Kit**
 ![SewingKit-128](SewingKit-128.png)
@@ -175,8 +175,8 @@ class CfgVehicles
 
             IsPainkillerLightItem=1;
             PainkillerLightItemDurationSeconds=300;
-        }
-    }
+        };
+    };
 
     class YourCustomPainkillerMediumItemClass
     {
@@ -186,8 +186,8 @@ class CfgVehicles
 
             IsPainkillerMediumItem=1;
             PainkillerMediumItemDurationSeconds=180;
-        }
-    }
+        };
+    };
 
     class YourCustomPainkillerStrongItemClass
     {
@@ -197,9 +197,9 @@ class CfgVehicles
 
             IsPainkillerStrongItem=1;
             PainkillerStrongItemDurationSeconds=60;
-        }
-    }
-}
+        };
+    };
+};
 ```
 
 The _ShowTips_ parameter enables or disables the item properties hint that appears before use.
@@ -217,9 +217,9 @@ class CfgVehicles
             IsBloodRegenItem=1;
             BloodRegenItemDurationSeconds=300;
             BloodRegenItemRegenMultiplier=5;
-        }
-    }
-}
+        };
+    };
+};
 ```
 
 Properties can be combined, for example, to create an item that regenerates blood while also being a strong painkiller:
@@ -238,9 +238,9 @@ class CfgVehicles
 
             IsPainkillerStrongItem=1;
             PainkillerStrongItemDurationSeconds=60;
-        }
-    }
-}
+        };
+    };
+};
 ```
 
 These parameters can also be applied to any liquid, granting it specific properties. For example, this is how you can make "Vodka" a weak painkiller:
@@ -254,15 +254,15 @@ class cfgLiquidDefinitions
             ShowTips=1;
 
             IsPainkillerLightItem=1;
-            PainkillerLightItemDurationSeconds=120;
-        }
-    }
-}
+            PainkillerLightItemDurationSeconds=300;
+        };
+    };
+};
 ```
 
 List of classes for vanilla liquids used in the game: Water, Vodka, Gasoline.
 
-Keep in mind that for liquids, the duration is calculated based on the volume relative to one liter. For example, if the effect duration for vodka is set to 120 seconds, drinking half a liter will grant the character 60 seconds of pain relief. If the remaining half-liter is consumed afterward, the effects will not stack, and the next dose will replace the previous one, as it will be more effective.
+Keep in mind that for liquids, the duration is calculated based on the volume relative to one liter. For example, if the effect duration for vodka is set to 300 seconds, drinking half a liter will grant the character 150 seconds of pain relief. If the remaining half-liter is consumed afterward, the effects will not stack, and the next dose will replace the previous one, as it will be more effective.
 
 The same applies to items that have a consumption scale. The effect duration will be based on the percentage of the item consumed.
 
@@ -276,6 +276,7 @@ class CfgVehicles
     {
         class InediaPain
         {
+            // This parameter enables or disables the item properties hint that appears before use
             ShowTips=1;
 
             // Light painkiller
@@ -318,9 +319,9 @@ class CfgVehicles
             IsHealthRegenItem=1;
             HealthRegenItemDurationSeconds=90;
             HealthRegenItemRegenMultiplier=20;
-        }
-    }
-}
+        };
+    };
+};
 ```
 
 ### Properties of medical tools
@@ -333,6 +334,7 @@ class CfgVehicles
     {
         class InediaPain
         {
+            // This parameter enables or disables the item properties hint that appears before use
             ShowTips=1;
 
             // Tool for closing deep wounds
@@ -396,9 +398,9 @@ class CfgVehicles
             CutClosureItemActionText="#STR_inediapain_remove_scratch";
             CutClosureItemActionAnimationId=71; // 59 - craft, 71 - sew, 58 - bandage, see DayZPlayerConstants.CMD_ACTIONFB_* constants
             CutClosureItemQuantityPerUse=5;
-        }
-    }
-}
+        };
+    };
+};
 ```
 
 Naturally, these parameters can also be combined to create multitools.
@@ -497,7 +499,7 @@ class CfgVehicles
             "InediaPain_Injectors4"
         };
     };
-}
+};
 ```
 
 ### Troubleshooting
@@ -520,9 +522,9 @@ class CfgVehicles
             IsHealthRegenItem=1;
             HealthRegenItemDurationSeconds=90;
             HealthRegenItemRegenMultiplier=20;
-        }
-    }
-}
+        };
+    };
+};
 ```
 
 Sometimes, a situation may arise where an item uses its own non-vanilla consumption actions. In this case, Inedia is unaware of these actions, and the parameters that grant the item various buffs will not work.
@@ -540,9 +542,9 @@ class CfgVehicles
             EnableFlugegeheimen=1;
 
             // .. here will be properties of Inedia medications and medical tools ...
-        }
-    }
-}
+        };
+    };
+};
 ```
 
 Keep in mind that after this, the item will lose all modded and vanilla actions, leaving only the Inedia actions and properties. These are the limitations of the Flugegeheimen, and it's up to you to decide whether to use this or implement everything through a script-based solution.
@@ -721,21 +723,24 @@ By default, painkillers statuses do not heal pain but only reduce their pain lev
 
 #### However, if you need to heal pain, use the method:
 
-_PlayerBase.InediaPain_GetPainManager().AddPainPercentForLimb(string limb, float value)_:
-* _limb_ => "head", "arms", "legs", "torso";
-* _value_ => percentage, negative floating-point value for treatment;
-
-Call this method when the character consumes the item you need with the desired parameters.
+Call this method when the character consumes the item you need with the desired parameters:
+```cpp
+// limb => "head", "arms", "legs", "torso"
+// value => percentage, negative floating-point value for treatment
+PlayerBase.InediaPain_GetPainManager().AddPainPercentForLimb(string limb, float value):
+```
 
 However, this method cannot heal a broken limb, as the fracture will not allow the pain to be reduced below 80%. But if you need to heal a fracture, you can use the method:
-
-_PlayerBase.InediaPain_GetPainManager().DeactivateBreakForLimb(string limb)_:
-* _limb_ => "head", "arms", "legs", "torso";
+```cpp
+// limb => "head", "arms", "legs", "torso"
+PlayerBase.InediaPain_GetPainManager().DeactivateBreakForLimb(string limb);
+```
 
 To deactivate a deep wound, use the method:
-
-_PlayerBase.InediaPain_GetPainManager().DeactivateDeepWoundForLimb(string limb)_:
-* _limb_ => "head", "arms", "legs", "torso";
+```cpp
+// limb => "head", "arms", "legs", "torso"
+PlayerBase.InediaPain_GetPainManager().DeactivateDeepWoundForLimb(string limb);
+```
 
 &nbsp;
 

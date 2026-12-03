@@ -51,6 +51,7 @@ Also after adding the SteamID, the following testing commands (entered in the ga
 * **\ieq [playerName|playerSteamID]** - Removes all equipment of the current or specified player and replaces it with test equipment. If [playerName|playerSteamID] is not specified, the command will be executed for the current player. There are also other equipment setups **\ieq2 \ieq3 \ieq4 \ieq5** for testing suppressed shots, submachine gun, shotgun, crossbow, and testing heavy defence or heavy load;
 * **\iammo [playerName|playerSteamID]** - Activates unlimited ammo mode and also fills the current weapon in the player's hands with ammunition. If [playerName|playerSteamID] is not specified, the command will be executed for the current player;
 * **\icar** - The command spawns a car ("Hatchback_02_Blue") in the direction the player is looking, 3 meters away from them;
+* **\ibike** - The command spawns a bike ("Motorbike_02_Red") in the direction the player is looking, 3 meters away from them;
 * **\izmb [distance] [amount]** - The command removes all infected within a 1-kilometer radius around the player and spawns [amount] random low STR/DEF infected in the direction the player is looking, [distance] meters away from them.
     * The parameters [distance] and [amount] are optional, if not specified, a [distance] = 10 meters and [amount] = 1 will be used;
 * **\izmbm [distance] [amount]** - Similar to the \izmb command, but spawns only medic zombies (medium STR/DEF).
@@ -94,18 +95,6 @@ With this parameter, you can change the type of notifications the player receive
 * **0** - informational message will be disabled;
 * **1** - informational message will be displayed in the game chat;
 * **2** - informational message will be displayed as a pop-up notification;
-
-This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
-
-***
-
-### ShowPainBadges
-
-The parameter takes a boolean value, "0" or "1".
-
-By using this parameter, you can disable debuff badges introduced by the pain mechanics.
-
-Please note that this will not disable the mechanics itself or the debuffs, it only disables the visual representation of debuffs. To disable the mechanics itself, refer to the _PainSystemIsActive_ parameter.
 
 This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
@@ -168,13 +157,15 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 ### HealthDrainWithCriticalPainLimbPerSecondPercent
 
-The parameter takes a float value >=0 and <=100.
+The parameter takes a float values >=-1 and <=100.
 
-Using this parameter, you can specify the percentage of health a character will lose per second if their limb is damaged by more than 90%.
+Using this parameter, you can specify the percentage of Health a character will lose per second if their limb is damaged by more than 80%.
 
-This value is cumulative for each limb. For example, if it is set to 0.1%, then when both arms and legs are damaged by more than 90%, the total health loss rate would be 0.1% + 0.1% = 0.2% per second.
+This value is cumulative for each limb. For example, if it is set to 0.1%, then when both arms and legs are damaged by more than 80%, the total Health loss rate would be 0.1% + 0.1% = 0.2% per second.
 
-Set this parameter to 0 to disable this mechanic.
+⚠️ Keep in mind that if this parameter is set to `0`, vanilla Health regeneration will still be disabled. This allows the parameter to control not only Health loss but also the disabling of Health regeneration.
+
+Set this parameter to `-1` to disable this mechanic.
 
 This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
@@ -182,13 +173,15 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 ### HealthDrainWithRedPainLimbPerSecondPercent
 
-The parameter takes a float value >=0 and <=100.
+The parameter takes a float values >=-1 and <=100.
 
-This parameter allows you to specify the percentage of health a character will lose per second if the pain in their limb is in the red zone, i.e., the limb is damaged from 50% to 90%.
+This parameter allows you to specify the percentage of Health a character will lose per second if the pain in their limb is in the red zone, i.e., the limb is damaged from 50% to 80%.
 
-This value is cumulative for each limb. For example, if it is set to 0.1%, then when both arms and legs are damaged by more than 90%, the total health loss rate would be 0.1% + 0.1% = 0.2% per second.
+This value is cumulative for each limb. For example, if it is set to 0.1%, then when both arms and legs are damaged by more than 80%, the total Health loss rate would be 0.1% + 0.1% = 0.2% per second.
 
-Set this parameter to 0 to disable this mechanic.
+⚠️ Keep in mind that if this parameter is set to `0`, vanilla Health regeneration will still be disabled. This allows the parameter to control not only Health loss but also the disabling of Health regeneration.
+
+Set this parameter to `-1` to disable this mechanic.
 
 This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
@@ -258,7 +251,7 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 The parameter takes a boolean value, "0" or "1".
 
-If this parameter is enabled, when head injury (pain) exceeds 90% (Inedia pain system) from the hits of any entities, the character will lose consciousness for a long time.
+If this parameter is enabled, when head injury (pain) exceeds 80% (Inedia pain system) from the hits of any entities, the character will lose consciousness for a long time.
 
 This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
@@ -268,7 +261,7 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 The parameter takes a boolean value, "0" or "1".
 
-If this parameter is enabled, when torso injury (pain) exceeds 90% (Inedia pain system) from the hits of any entities, the character will be forced to crouch.
+If this parameter is enabled, when torso injury (pain) exceeds 80% (Inedia pain system) from the hits of any entities, the character will be forced to crouch.
 
 This parameter is meaningless and will not work if the entire Inedia pain system (parameter _PainSystemIsActive_) is disabled.
 
@@ -290,7 +283,7 @@ This parameter is meaningless and will not work if the entire Inedia pain system
 
 The parameter takes a boolean value, "0" or "1".
 
-If this parameter is enabled, when arms injury (pain) exceeds 90% (Inedia pain system) from the hits of any entities, then if the character takes aim, he will lower his arms.
+If this parameter is enabled, when arms injury (pain) exceeds 80% (Inedia pain system) from the hits of any entities, then if the character takes aim, he will lower his arms.
 
 This debuff will not take effect if the character is lying down.
 

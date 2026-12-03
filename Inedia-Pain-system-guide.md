@@ -101,12 +101,13 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
     * In close combat, the character won't be able to heavily stun the infected;
     * Performing close combat attacks causes the character to receive average shock damage (effect is influenced by fractures and bullets). This mechanic is disabled by the parameter _ShockIfAttackingWithPainedArms_;
     * When aiming, the character's arms lower after a certain duration (effect is influenced by fractures and bullets). A small amount of aiming time, which depends on the level of pain in the arms and the weight of the weapon. At the same time, it is still possible to hold the weapon from the hip, but shock regeneration will be disabled, and the player will take medium shock damage. While prone, the aforementioned debuffs will not apply, allowing for comfortable aiming and shooting. The arms lowering mechanic is disabled by the parameter _ArmsLowerWhenAimingWithPainedArms_;
-    * If the percentage of arms pain exceeds 90% after receiving damage, then if the character takes aim, he will lower his arms. This mechanic is disabled by the parameter _ArmsLowerWhenOverPainedArmsReceivingHits_;
+    * If the percentage of arms pain exceeds 80% after receiving damage, then if the character takes aim, he will lower his arms. This mechanic is disabled by the parameter _ArmsLowerWhenOverPainedArmsReceivingHits_;
     * When performing various animated actions (crafting, reloading weapons, chopping wood, etc.), the character receives high shock damage (effect is influenced by fractures and bullets). You can adjust the shock damage of any action using the parameter _ArmsPainShockDamageActions_.
     * If the character is carrying an item weighing more than 10 kg in their hands, they will receive shock damage starting at 2%, depending on the item's weight. This damage also varies based on whether the limb has a fracture or a bullet lodged in it. This mechanic is disabled by the parameter _ShockIfRunsWithPainedArms_;
     * If a character climbs a ladder, they will receive 2% shock damage. This mechanic is disabled by the parameter _ShockIfRunsWithPainedArms_;
-    * If arms pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
-    * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 90%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
+    * If the pain level is between 50% and 80%, vanilla HP regeneration will be disabled. You can adjust this behavior or disable this mechanic entirely using the _HealthDrainWithRedPainLimbPerSecondPercent_ parameter.
+    * If arms pain exceeds 80%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
+    * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 80%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
 
 \* If the character is lying down, the debuff of lowering the weapon, as well as the debuffs from arm sway, do not apply.
 
@@ -125,8 +126,9 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
 * ![pain-legs-red](pain-legs-red-32.png) **Level 3 (50-100%)**:
     * Very significant decrease in movement speed (~6-7 km/h – jogging) and the character cannot sprint and jump over high obstacles;
     * While moving, shock does not recover but is only consumed, 0.4% per second (effect is influenced by fractures, bullets and load weight). This mechanic is disabled by the parameter _ShockIfRunsWithPainedLegs_;
-    * If the legs pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
-    * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 90%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
+    * If the pain level is between 50% and 80%, vanilla HP regeneration will be disabled. You can adjust this behavior or disable this mechanic entirely using the _HealthDrainWithRedPainLimbPerSecondPercent_ parameter.
+    * If the legs pain exceeds 80%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
+    * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 80%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
 
 ## Torso pain
 * ![pain-torso-yellow](pain-torso-yellow-32.png) **Level 1 (10-30%)**:
@@ -137,9 +139,10 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
 * ![pain-torso-red](pain-torso-red-32.png) **Level 3 (50-100%)**:
     * Slight decrease in movement speed (~12 km/h – jogging, ~20 km/h – sprinting);
     * 8% chance per second of completely draining stamina (effect is influenced by fractures and bullets);
-    * If the percentage of torso pain exceeds 90% after receiving damage, the character will be forced to crouch. This mechanic is disabled by the parameter _CrouchWhenOverPainedTorsoReceivingHits_;
-    * If the torso pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
-    * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 90%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
+    * If the percentage of torso pain exceeds 80% after receiving damage, the character will be forced to crouch. This mechanic is disabled by the parameter _CrouchWhenOverPainedTorsoReceivingHits_;
+    * If the pain level is between 50% and 80%, vanilla HP regeneration will be disabled. You can adjust this behavior or disable this mechanic entirely using the _HealthDrainWithRedPainLimbPerSecondPercent_ parameter.
+    * If the torso pain exceeds 80%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
+    * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 80%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
 
 \* After the stamina reset occurs, its regeneration is frozen for 10 seconds. You can change this duration using the _DisableStaminaRegenWhenTorsoPainDurationSeconds_ parameter.
 
@@ -154,11 +157,12 @@ Depending on the level of pain, corresponding debuffs are applied to the limb:
     * Slight decrease in movement speed (~12 km/h – jogging, ~20 km/h – sprinting);
     * With a 0.3% chance per second (effect is influenced by fractures and bullets), the player hears auditory hallucinations (infected sounds, gunfire, bullet whizzes). This mechanic is disabled by the parameter _AuditoryHallucinationsWithPainedHead_;
     * With a 0.2% chance per second (effect is influenced by fractures and bullets), the player might vomit, but it doesn't work if the character is in a resting pose. Vomiting mechanic is disabled by the parameter _VomitWithPainedHead_;
-    * If the percentage of head pain exceeds 90% after receiving damage, the character loses consciousness for a long time. This mechanic is disabled by the parameter _UnconsciousWhenOverPainedHeadReceivingHits_.
-    * If the head pain exceeds 90%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
-    * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 90%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
+    * If the percentage of head pain exceeds 80% after receiving damage, the character loses consciousness for a long time. This mechanic is disabled by the parameter _UnconsciousWhenOverPainedHeadReceivingHits_.
+    * If the pain level is between 50% and 80%, vanilla HP regeneration will be disabled. You can adjust this behavior or disable this mechanic entirely using the _HealthDrainWithRedPainLimbPerSecondPercent_ parameter.
+    * If the head pain exceeds 80%, the player will begin to lose health from pain shock at a rate of _HealthDrainWithCriticalPainLimbPerSecondPercent_ percent HP per second. Since it’s pain shock, the health drain will not occur while the player is unconscious. At the same time, the pain icon in the critical zone will flash;
+    * You can also configure the HP loss for the character when the pain in their limb is in the red zone (pain from 50% to 80%) using the parameter _HealthDrainWithRedPainLimbPerSecondPercent_, however, by default, this mechanic is disabled;
 
-\* If the pain damage to the head is greater than or equal to "5", then ambient sounds are muted by 70%, the player hears ringing in the ears, vision is blurred (for a duration of 2.5 to 10 seconds depending on the head protection and damage received), weapon sway is applied (for a duration of 3.75 to 15 seconds depending on the head protection and damage received), and movement speed is severely reduced (for a duration of 5 to 20 seconds depending on the head protection and damage received). The effects are activated no more than once every 60 seconds. Any of these effects can be turned off: _TinnitusWhenHeadReceivingHits_, _BlurWhenHeadReceivingHits_, _SoundAttenuationWhenHeadReceivingHits_, _WeaponSwayWhenHeadReceivingHits_, _MovementCoordinationImpairmentWhenHeadReceivingHits_.
+\* If the pain damage to the head is greater than or equal to `5`, then ambient sounds are muted by 70%, the player hears ringing in the ears, vision is blurred, weapon sway is applied, melee damage is reduced by half, and movement speed is severely reduced, for a duration of `4` to `30` seconds depending on the head protection and damage received. The effect cannot be activated again for `10` seconds after it ends. Any of these effects can be turned off: _TinnitusWhenHeadReceivingHits_, _BlurWhenHeadReceivingHits_, _SoundAttenuationWhenHeadReceivingHits_, _WeaponSwayWhenHeadReceivingHits_, _MovementCoordinationImpairmentWhenHeadReceivingHits_.
 
 \* Head cannot be injured by melee attacks if the player is in a block, in this case, all the damage is redirected to other parts of the body.
 
@@ -220,9 +224,10 @@ When receiving damage from various creatures, the player can suffer deep wounds 
 * Using the parameter _LimbsDeepWoundFromFalls_, you can disable limb deep wounds from falls, and with the parameter _LegsDeepWoundFromTraps_, you can disable leg deep wound from stepping into a bear trap.
 * The _PainSystemNotificationsType_ parameter allows you to change the notification type for the deep wounds system (to in-game chat, pop-up, or disable notifications altogether).
 * How is the chance of receiving a deep wound calculated?
-    * A deep wound cannot be inflicted on a limb that is 100% protected against blood damage. For example, it is impossible to cause a deep wound to the torso if the character is wearing a bulletproof vest.
-    * If blood damage occurs, the chance of getting a deep wound is determined by the ammo used to inflict the damage, specifically the "CfgAmmo AmmoClass DamageApplied bleedThreshold" parameter, as well as the blood damage, which depends on the equipment worn by the player. The chance of getting a deep wound is equal to [bleedThreshold * bloodDamage] percent.
-    * The chance of infected causing deep wounds has been reduced by 3 times when dealing damage to the head and by 10 times when dealing damage to other parts of the body.
+    * The base chance of receiving a deep wound, before armor protection is applied, is determined by the ammo type used to inflict the damage (`CfgAmmo AmmoClass DamageApplied bleedThreshold` vanilla config parameter).
+    * Armor's protection against blood damage linearly reduces the chance of receiving a deep wound, down to 0%. Vanilla bulletproof vests provides 100% protection against deep wounds to the torso.
+    * If armor is in condition `STATE_DAMAGED`, its protection against blood damage is reduced by 10%, and in condition `STATE_BADLY_DAMAGED`, by 20%. This means that if a bulletproof vest is damaged, the player has a chance of receiving a deep wound.
+    * The chance of receiving deep wounds from infected has been reduced by 10 times.
     * With the _PlayersDeepWoundChancesMultiplier_, _ZombiesDeepWoundChancesMultiplier_, _AnimalsDeepWoundChancesMultiplier_ parameters, you can influence the chance of getting a deep wound when taking damage from any type of creature.
 
 ### Medications that affect deep wounds
@@ -258,7 +263,7 @@ When receiving damage from firearms to unprotected parts of the body, the charac
 * Bullet wounds cannot be inflicted on NPCs and bots, as they cannot treat them.
 * How is the chance of receiving a bullet wound calculated?
     * An important condition for sustaining a bullet wound is receiving a deep wound.
-    * The chance of sustaining a bullet wound is calculated based on the damage caused by the bullet but cannot be less than 30%. Additionally, there is a minimum damage threshold below which a bullet cannot cause a bullet wound and will instead leave only a deep wound. The more powerful the bullet, the lower the chance it will remain in the body. For example, a .22 LR bullet has a very high chance of staying in the body (almost 100%) but causes only minor bleeding. In contrast, a rifle bullet has a much lower chance of remaining in the body (as it is more likely to pass through) but will leave a deep wound with severe bleeding.
+    * The chance of sustaining a bullet wound is calculated based on the damage caused by the bullet but cannot be less than 50%. The more powerful the bullet, the lower the chance it will remain in the body. For example, a .22 LR bullet has a very high chance of staying in the body (almost 100%) but causes only minor bleeding. In contrast, a rifle bullet has a much lower chance of remaining in the body (as it is more likely to pass through) but will leave a deep wound with severe bleeding.
 
 ### Medicine that affects bullet wounds
 
@@ -294,7 +299,6 @@ When receiving gunshot or piercing weapon damage to the torso from other players
 # Other settings and parameters
 * Using parameters _VehicleCrashPainMultiplier_, _VehicleCollisionsPainMultiplier_, _FallPainMultiplier_, _ExplosionsPainMultiplier_ and _FireDamagePainMultiplier_, you can specify the pain multipliers that the character receives from vehicle crashes, collisions with vehicles, falls from height, explosions and fireplace.
 * Using the parameter _ArmsPainUnrestrainItems_ you can adjust the amount of pain damage per second for any item from which the character attempts to break free (e.g., handcuffs).
-* If you want to keep the pain system and debuffs but only disable debuff badges, use parameter _ShowPainBadges_.
 * The _PainSystemNotificationsType_ parameter allows you to change the notification type for the pain system (to in-game chat, pop-up, or disable notifications altogether).
 * The parameter _ShowMedicationInfo_ can be used to disable the effect list tips that appear before use, globally for all medical items.
 
