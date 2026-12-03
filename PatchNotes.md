@@ -1,4 +1,5 @@
-<!--* [PatchNotes_1.11](PatchNotes_1.11)-->
+<!--* [PatchNotes_1.12](PatchNotes_1.12)-->
+* [PatchNotes_1.11](PatchNotes_1.11)
 * [PatchNotes_1.10](PatchNotes_1.10)
 * [PatchNotes_1.9](PatchNotes_1.9)
 * [PatchNotes_1.8](PatchNotes_1.8)
