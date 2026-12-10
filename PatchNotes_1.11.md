@@ -54,7 +54,7 @@ Therefore, to bring `Vodka` duration of effect closer to that of pharmaceutical 
 - `DayZ 1.30`: In the paths to JSON configuration files in the scripts, backslashes have been replaced with forward slashes (just in case, as there is a suspicion that they might cause issues on some hosting platforms).
 - `DayZ 1.30 Update 4`: Fixed an issue that prevented players from receiving pain system debuffs after vehicle crashes (deprecated method `Transport.DamageCrew(...)`).
 - Fixed several implicit type conversion bugs that could lead to memory corruption. This will most likely fix various weird errors in the logs and other random bugs that occasionally occurred on some servers.
-- The number of frames in the blood pool animation that appears after a creature is killed has been increased from `4` to `16`. The animation itself has also been replaced.
+- The number of frames in the blood pool animation that appears after a creature is killed has been increased from `4` to `16`. Also improved the blood pool texture itself and added randomized particle rotation when aligning them with the surface normal.
 - New auditory hallucination sounds have been added (wolf sounds).
 - Fixed issues with vanilla Shock damage being subtracted twice in some Inedia modifiers, which caused increased Shock damage in situations where it shouldn't have occurred.
 - Fixed an issue where disabling _VomitWithPainedHead_ would also disable _UnconsciousWhenHeadBreak_. This behavior was unintended, as these mechanics are designed to operate independently of each other.
